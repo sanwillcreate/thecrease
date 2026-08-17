@@ -4,10 +4,12 @@ import math
 INPUT_FILE = "players.json"
 OUTPUT_FILE = "rated_players.json"
 
-MIN_BATTING_BALLS = 500
-MIN_BOWLING_BALLS = 500
+MIN_BATTING_BALLS = 300
+MIN_BOWLING_BALLS = 300
 
-CONFIDENCE_REFERENCE = 2500
+# A smaller reference than the old 2500-ball value lets established
+# players become trustworthy faster while still shrinking small samples.
+CONFIDENCE_REFERENCE = 1200
 
 # =========================================
 # ROLE THRESHOLDS
@@ -38,6 +40,9 @@ with open(
 # =========================================
 
 def percentile_score(value, values):
+
+    if not values:
+        return 50
 
     count = 0
 
@@ -87,6 +92,13 @@ for player in players.values():
             batting["balls"]
         ) * 100
 
+        average = (
+            batting["runs"] /
+            batting["dismissals"]
+            if batting["dismissals"] > 0
+            else batting["runs"]
+        )
+
         boundary_rate = (
             batting["fours"] +
             (1.5 * batting["sixes"])
@@ -98,6 +110,9 @@ for player in players.values():
 
             "strike_rate":
                 strike_rate,
+
+            "average":
+                average,
 
             "boundary_rate":
                 boundary_rate,
@@ -165,6 +180,11 @@ strike_rates = [
     for player in batting_pool
 ]
 
+batting_averages = [
+    player["average"]
+    for player in batting_pool
+]
+
 boundary_rates = [
     player["boundary_rate"]
     for player in batting_pool
@@ -209,6 +229,15 @@ for player in batting_pool:
     )
 
     # -------------------------------------
+    # AVERAGE SCORE
+    # -------------------------------------
+
+    average_score = percentile_score(
+        player["average"],
+        batting_averages
+    )
+
+    # -------------------------------------
     # BOUNDARY SCORE
     # -------------------------------------
 
@@ -221,13 +250,20 @@ for player in batting_pool:
     # RAW BATTING POWER
     # -------------------------------------
     #
-    # 60% Strike Rate
-    # 40% Boundary Power
+    # Strike rate remains the largest single
+    # component because this is T20 cricket.
+    #
+    # Average protects against rewarding pure
+    # acceleration without enough run value.
+    #
+    # Boundary rate adds a smaller signal for
+    # attacking intent without dominating SR.
     #
 
     raw_power = (
-        0.60 * sr_score +
-        0.40 * boundary_score
+        0.50 * sr_score +
+        0.30 * average_score +
+        0.20 * boundary_score
     )
 
     # -------------------------------------
@@ -238,9 +274,9 @@ for player in batting_pool:
         player["balls"]
     )
 
-    # Confidence does NOT add power.
-    # It only determines how much we trust
-    # the player's statistical performance.
+    # Confidence shrinks extreme results
+    # toward a neutral 50 rather than acting
+    # as a simple penalty.
 
     final_power = (
         50 +
@@ -259,6 +295,11 @@ for player in batting_pool:
 
             "strike_rate_score": round(
                 sr_score,
+                2
+            ),
+
+            "average_score": round(
+                average_score,
                 2
             ),
 
@@ -299,7 +340,7 @@ for player in bowling_pool:
         economies
     )
 
-    # Lower economy is better
+    # Lower economy is better.
 
     economy_score = (
         100 -
@@ -319,17 +360,16 @@ for player in bowling_pool:
     # RAW BOWLING POWER
     # -------------------------------------
     #
-    # 40% Wickets
-    # 40% Economy
-    # 20% Dot Balls
-    #
-    # Wickets > Economy > Dots
+    # Wicket taking gets the largest weight.
+    # Economy remains equally important in
+    # practical T20 value.
+    # Dot balls are useful but less decisive.
     #
 
     raw_power = (
-        0.40 * wicket_score +
+        0.45 * wicket_score +
         0.40 * economy_score +
-        0.20 * dot_score
+        0.15 * dot_score
     )
 
     # -------------------------------------
@@ -340,9 +380,8 @@ for player in bowling_pool:
         player["balls"]
     )
 
-    # Confidence does NOT add power.
-    # It only reduces the influence of
-    # players with smaller samples.
+    # Confidence shrinks extreme results
+    # toward a neutral 50.
 
     final_power = (
         50 +

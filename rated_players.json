@@ -27,20 +27,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 78.56,
-      "bowling": 46.43
+      "batting": 85.22,
+      "bowling": 43.88
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 85.0,
-        "boundary_score": 94.29,
-        "confidence": 73.77
+        "strike_rate_score": 82.26,
+        "average_score": 93.01,
+        "boundary_score": 92.47,
+        "confidence": 93.85
       },
       "bowling": {
-        "wicket_score": 2.63,
-        "economy_score": 65.13,
-        "dot_score": 25.0,
-        "confidence": 19.97
+        "wicket_score": 4.74,
+        "economy_score": 68.72,
+        "dot_score": 26.07,
+        "confidence": 37.13
       }
     }
   },
@@ -73,14 +74,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 36.98,
+      "batting": 30.32,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 18.57,
-        "boundary_score": 20.71,
-        "confidence": 42.6
+        "strike_rate_score": 22.58,
+        "average_score": 17.2,
+        "boundary_score": 24.19,
+        "confidence": 68.55
       },
       "bowling": {}
     }
@@ -111,14 +113,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 64.45,
+      "batting": 71.17,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 97.14,
-        "boundary_score": 97.14,
-        "confidence": 30.65
+        "strike_rate_score": 96.24,
+        "average_score": 74.73,
+        "boundary_score": 95.7,
+        "confidence": 53.35
       },
       "bowling": {}
     }
@@ -152,14 +155,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 39.8,
+      "batting": 35.02,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 20.0,
-        "boundary_score": 16.43,
-        "confidence": 32.46
+        "strike_rate_score": 23.66,
+        "average_score": 24.19,
+        "boundary_score": 20.43,
+        "confidence": 55.85
       },
       "bowling": {}
     }
@@ -191,20 +195,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 60.81,
-      "bowling": 54.26
+      "batting": 63.76,
+      "bowling": 56.84
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 58.57,
-        "boundary_score": 77.14,
-        "confidence": 67.54
+        "strike_rate_score": 59.14,
+        "average_score": 69.35,
+        "boundary_score": 74.19,
+        "confidence": 90.41
       },
       "bowling": {
-        "wicket_score": 42.11,
-        "economy_score": 62.5,
-        "dot_score": 78.95,
-        "confidence": 55.82
+        "wicket_score": 43.6,
+        "economy_score": 66.82,
+        "dot_score": 80.09,
+        "confidence": 81.76
       }
     }
   },
@@ -235,20 +240,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 45.18,
-      "bowling": 48.33
+      "batting": 39.87,
+      "bowling": 47.4
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 33.57,
-        "boundary_score": 24.29,
-        "confidence": 23.91
+        "strike_rate_score": 36.56,
+        "average_score": 9.68,
+        "boundary_score": 27.42,
+        "confidence": 43.4
       },
       "bowling": {
-        "wicket_score": 11.18,
-        "economy_score": 75.0,
-        "dot_score": 38.16,
-        "confidence": 21.18
+        "wicket_score": 14.69,
+        "economy_score": 77.25,
+        "dot_score": 38.86,
+        "confidence": 39.09
       }
     }
   },
@@ -278,15 +284,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 55.18
+      "bowling": 60.68
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 91.45,
-        "economy_score": 48.03,
-        "dot_score": 69.74,
-        "confidence": 26.24
+        "wicket_score": 89.1,
+        "economy_score": 54.98,
+        "dot_score": 71.09,
+        "confidence": 46.96
       }
     }
   },
@@ -319,15 +325,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 61.4
+      "bowling": 66.84
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 88.82,
-        "economy_score": 56.58,
-        "dot_score": 30.26,
-        "confidence": 80.21
+        "wicket_score": 84.83,
+        "economy_score": 61.61,
+        "dot_score": 30.81,
+        "confidence": 96.58
       }
     }
   },
@@ -358,14 +364,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 59.57,
+      "batting": 71.24,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 62.14,
-        "boundary_score": 60.0,
-        "confidence": 84.75
+        "strike_rate_score": 62.37,
+        "average_score": 95.16,
+        "boundary_score": 59.68,
+        "confidence": 98.01
       },
       "bowling": {}
     }
@@ -400,14 +407,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 33.63,
+      "batting": 48.14,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 28.57,
-        "boundary_score": 35.71,
-        "confidence": 88.12
+        "strike_rate_score": 31.18,
+        "average_score": 83.33,
+        "boundary_score": 37.63,
+        "confidence": 98.82
       },
       "bowling": {}
     }
@@ -441,20 +449,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 42.62,
-      "bowling": 46.84
+      "batting": 42.93,
+      "bowling": 46.69
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 27.86,
-        "boundary_score": 15.0,
-        "confidence": 27.04
+        "strike_rate_score": 30.65,
+        "average_score": 53.76,
+        "boundary_score": 19.35,
+        "confidence": 48.14
       },
       "bowling": {
-        "wicket_score": 36.18,
-        "economy_score": 51.97,
-        "dot_score": 23.68,
-        "confidence": 31.64
+        "wicket_score": 37.91,
+        "economy_score": 57.82,
+        "dot_score": 25.12,
+        "confidence": 54.73
       }
     }
   },
@@ -488,20 +497,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 45.67,
-      "bowling": 48.11
+      "batting": 42.2,
+      "bowling": 48.37
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 35.0,
-        "boundary_score": 53.57,
-        "confidence": 57.21
+        "strike_rate_score": 38.17,
+        "average_score": 36.56,
+        "boundary_score": 52.69,
+        "confidence": 82.94
       },
       "bowling": {
-        "wicket_score": 23.03,
-        "economy_score": 82.24,
-        "dot_score": 7.24,
-        "confidence": 29.39
+        "wicket_score": 26.07,
+        "economy_score": 83.89,
+        "dot_score": 10.43,
+        "confidence": 51.57
       }
     }
   },
@@ -535,16 +545,22 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 40.1,
-      "bowling": 0
+      "batting": 32.83,
+      "bowling": 40.74
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 30.71,
-        "boundary_score": 12.86,
-        "confidence": 37.45
+        "strike_rate_score": 33.87,
+        "average_score": 6.99,
+        "boundary_score": 17.2,
+        "confidence": 62.37
       },
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 1.42,
+        "economy_score": 36.49,
+        "dot_score": 3.79,
+        "confidence": 27.08
+      }
     }
   },
   "890946a0": {
@@ -574,14 +590,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 37.39,
+      "batting": 29.69,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 10.0,
-        "boundary_score": 32.86,
-        "confidence": 40.86
+        "strike_rate_score": 15.05,
+        "average_score": 16.13,
+        "boundary_score": 35.48,
+        "confidence": 66.52
       },
       "bowling": {}
     }
@@ -613,11 +630,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 45.95
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 22.75,
+        "economy_score": 60.19,
+        "dot_score": 14.22,
+        "confidence": 29.88
+      }
     }
   },
   "2e81a32d": {
@@ -647,16 +669,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 67.84
+      "batting": 36.91,
+      "bowling": 70.52
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 1.61,
+        "average_score": 1.08,
+        "boundary_score": 1.61,
+        "confidence": 26.96
+      },
       "bowling": {
-        "wicket_score": 61.18,
-        "economy_score": 73.03,
-        "dot_score": 87.5,
-        "confidence": 84.2
+        "wicket_score": 61.61,
+        "economy_score": 74.88,
+        "dot_score": 88.63,
+        "confidence": 97.86
       }
     }
   },
@@ -690,15 +717,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 65.08
+      "bowling": 72.25
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 83.55,
-        "economy_score": 66.45,
-        "dot_score": 90.79,
-        "confidence": 53.55
+        "wicket_score": 80.09,
+        "economy_score": 70.14,
+        "dot_score": 91.94,
+        "confidence": 79.76
       }
     }
   },
@@ -728,16 +755,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 68.64
+      "batting": 53.94,
+      "bowling": 74.1
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 89.78,
+        "average_score": 3.23,
+        "boundary_score": 89.25,
+        "confidence": 28.7
+      },
       "bowling": {
-        "wicket_score": 70.39,
-        "economy_score": 88.16,
-        "dot_score": 55.92,
-        "confidence": 75.76
+        "wicket_score": 69.19,
+        "economy_score": 89.57,
+        "dot_score": 56.4,
+        "confidence": 94.78
       }
     }
   },
@@ -771,14 +803,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 32.73,
+      "batting": 27.3,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 12.86,
-        "boundary_score": 35.0,
-        "confidence": 61.06
+        "strike_rate_score": 17.2,
+        "average_score": 25.27,
+        "boundary_score": 37.1,
+        "confidence": 85.98
       },
       "bowling": {}
     }
@@ -810,14 +843,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 75.2,
+      "batting": 82.72,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 85.71,
-        "boundary_score": 85.0,
-        "confidence": 71.12
+        "strike_rate_score": 82.8,
+        "average_score": 91.4,
+        "boundary_score": 82.8,
+        "confidence": 92.48
       },
       "bowling": {}
     }
@@ -848,16 +882,22 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 46.06,
-      "bowling": 0
+      "batting": 52.02,
+      "bowling": 48.27
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 40.71,
-        "boundary_score": 52.86,
-        "confidence": 88.99
+        "strike_rate_score": 43.55,
+        "average_score": 66.13,
+        "boundary_score": 52.15,
+        "confidence": 98.99
       },
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 39.81,
+        "economy_score": 62.09,
+        "dot_score": 1.42,
+        "confidence": 24.61
+      }
     }
   },
   "fb2d1dda": {
@@ -888,14 +928,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 56.84,
+      "batting": 56.31,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 56.43,
-        "boundary_score": 69.29,
-        "confidence": 59.1
+        "strike_rate_score": 57.53,
+        "average_score": 50.54,
+        "boundary_score": 67.74,
+        "confidence": 84.47
       },
       "bowling": {}
     }
@@ -926,14 +967,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 35.01,
+      "batting": 40.23,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 29.29,
-        "boundary_score": 30.71,
-        "confidence": 74.43
+        "strike_rate_score": 32.8,
+        "average_score": 54.84,
+        "boundary_score": 33.87,
+        "confidence": 94.16
       },
       "bowling": {}
     }
@@ -965,20 +1007,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 46.55,
-      "bowling": 44.17
+      "batting": 42.57,
+      "bowling": 44.83
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 44.29,
-        "boundary_score": 39.29,
-        "confidence": 44.7
+        "strike_rate_score": 46.24,
+        "average_score": 27.42,
+        "boundary_score": 40.86,
+        "confidence": 70.89
       },
       "bowling": {
-        "wicket_score": 17.76,
-        "economy_score": 77.63,
-        "dot_score": 15.13,
-        "confidence": 66.09
+        "wicket_score": 21.33,
+        "economy_score": 79.62,
+        "dot_score": 18.48,
+        "confidence": 89.5
       }
     }
   },
@@ -1007,20 +1050,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 68.36,
-      "bowling": 40.05
+      "batting": 68.83,
+      "bowling": 38.74
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 80.0,
-        "boundary_score": 80.71,
-        "confidence": 60.61
+        "strike_rate_score": 78.49,
+        "average_score": 57.53,
+        "boundary_score": 77.42,
+        "confidence": 85.64
       },
       "bowling": {
-        "wicket_score": 44.08,
-        "economy_score": 24.34,
-        "dot_score": 2.63,
-        "confidence": 45.03
+        "wicket_score": 45.5,
+        "economy_score": 32.7,
+        "dot_score": 4.27,
+        "confidence": 71.25
       }
     }
   },
@@ -1050,20 +1094,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 63.01,
-      "bowling": 39.1
+      "batting": 64.11,
+      "bowling": 36.13
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 77.14,
-        "boundary_score": 67.86,
-        "confidence": 55.51
+        "strike_rate_score": 76.34,
+        "average_score": 52.69,
+        "boundary_score": 66.67,
+        "confidence": 81.5
       },
       "bowling": {
-        "wicket_score": 44.74,
-        "economy_score": 10.53,
-        "dot_score": 32.24,
-        "confidence": 50.82
+        "wicket_score": 45.97,
+        "economy_score": 16.11,
+        "dot_score": 32.7,
+        "confidence": 77.2
       }
     }
   },
@@ -1097,15 +1142,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 42.63
+      "bowling": 39.37
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 15.79,
-        "economy_score": 28.29,
-        "dot_score": 65.79,
-        "confidence": 38.37
+        "wicket_score": 19.43,
+        "economy_score": 36.97,
+        "dot_score": 64.93,
+        "confidence": 63.52
       }
     }
   },
@@ -1135,15 +1180,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 55.92
+      "bowling": 61.17
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 84.87,
-        "economy_score": 36.84,
-        "dot_score": 80.26,
-        "confidence": 40.14
+        "wicket_score": 81.04,
+        "economy_score": 45.97,
+        "dot_score": 81.04,
+        "confidence": 65.67
       }
     }
   },
@@ -1173,15 +1218,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 73.66
+      "bowling": 78.69
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 72.37,
-        "economy_score": 89.47,
-        "dot_score": 79.61,
-        "confidence": 77.17
+        "wicket_score": 70.62,
+        "economy_score": 90.52,
+        "dot_score": 80.57,
+        "confidence": 95.39
       }
     }
   },
@@ -1216,14 +1261,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 30.23,
+      "batting": 40.6,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 25.0,
-        "boundary_score": 27.14,
-        "confidence": 81.9
+        "strike_rate_score": 28.49,
+        "average_score": 67.2,
+        "boundary_score": 29.57,
+        "confidence": 97.16
       },
       "bowling": {}
     }
@@ -1259,14 +1305,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 47.99,
+      "batting": 43.02,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 43.57,
-        "boundary_score": 50.71,
-        "confidence": 56.24
+        "strike_rate_score": 45.7,
+        "average_score": 28.49,
+        "boundary_score": 50.54,
+        "confidence": 82.12
       },
       "bowling": {}
     }
@@ -1300,14 +1347,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 36.25,
+      "batting": 46.68,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 32.86,
-        "boundary_score": 12.14,
-        "confidence": 54.07
+        "strike_rate_score": 36.02,
+        "average_score": 81.72,
+        "boundary_score": 16.67,
+        "confidence": 80.23
       },
       "bowling": {}
     }
@@ -1339,20 +1387,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 47.67,
-      "bowling": 44.58
+      "batting": 46.14,
+      "bowling": 42.2
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 45.0,
-        "boundary_score": 33.57,
-        "confidence": 24.36
+        "strike_rate_score": 46.77,
+        "average_score": 35.48,
+        "boundary_score": 36.02,
+        "confidence": 44.1
       },
       "bowling": {
-        "wicket_score": 21.05,
-        "economy_score": 32.24,
-        "dot_score": 31.58,
-        "confidence": 24.21
+        "wicket_score": 24.64,
+        "economy_score": 40.76,
+        "dot_score": 32.23,
+        "confidence": 43.87
       }
     }
   },
@@ -1383,14 +1432,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 49.55,
+      "batting": 63.05,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 55.71,
-        "boundary_score": 40.0,
-        "confidence": 79.46
+        "strike_rate_score": 56.99,
+        "average_score": 89.25,
+        "boundary_score": 41.4,
+        "confidence": 96.3
       },
       "bowling": {}
     }
@@ -1423,14 +1473,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 30.27,
+      "batting": 32.51,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 7.14,
-        "boundary_score": 2.14,
-        "confidence": 43.99
+        "strike_rate_score": 11.83,
+        "average_score": 59.14,
+        "boundary_score": 6.99,
+        "confidence": 70.11
       },
       "bowling": {}
     }
@@ -1465,15 +1516,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 48.42
+      "bowling": 50.12
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 31.58,
-        "economy_score": 84.21,
-        "dot_score": 1.97,
-        "confidence": 48.07
+        "wicket_score": 34.12,
+        "economy_score": 85.78,
+        "dot_score": 3.32,
+        "confidence": 74.46
       }
     }
   },
@@ -1506,15 +1557,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 52.52
+      "bowling": 54.85
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 46.05,
-        "economy_score": 44.08,
-        "dot_score": 92.11,
-        "confidence": 56.4
+        "wicket_score": 46.92,
+        "economy_score": 52.13,
+        "dot_score": 92.89,
+        "confidence": 82.26
       }
     }
   },
@@ -1548,11 +1599,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 54.87
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 97.63,
+        "economy_score": 48.82,
+        "dot_score": 10.9,
+        "confidence": 32.24
+      }
     }
   },
   "66b30f71": {
@@ -1586,15 +1642,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 52.59
+      "bowling": 54.68
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 42.76,
-        "economy_score": 53.29,
-        "dot_score": 86.18,
-        "confidence": 45.77
+        "wicket_score": 44.08,
+        "economy_score": 58.77,
+        "dot_score": 87.68,
+        "confidence": 72.06
       }
     }
   },
@@ -1626,15 +1682,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 59.27
+      "bowling": 67.3
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 95.39,
-        "economy_score": 68.42,
-        "dot_score": 35.53,
-        "confidence": 40.95
+        "wicket_score": 93.36,
+        "economy_score": 71.56,
+        "dot_score": 35.55,
+        "confidence": 66.63
       }
     }
   },
@@ -1666,11 +1722,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 55.58,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 60.75,
+        "average_score": 73.66,
+        "boundary_score": 77.96,
+        "confidence": 30.87
+      },
       "bowling": {}
     }
   },
@@ -1703,14 +1764,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 49.67,
+      "batting": 49.82,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 40.0,
-        "boundary_score": 63.57,
-        "confidence": 58.36
+        "strike_rate_score": 42.47,
+        "average_score": 53.23,
+        "boundary_score": 62.9,
+        "confidence": 83.88
       },
       "bowling": {}
     }
@@ -1741,20 +1803,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 50.34,
-      "bowling": 46.03
+      "batting": 58.36,
+      "bowling": 43.65
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 53.57,
-        "boundary_score": 45.71,
-        "confidence": 80.18
+        "strike_rate_score": 54.3,
+        "average_score": 74.19,
+        "boundary_score": 46.24,
+        "confidence": 96.57
       },
       "bowling": {
-        "wicket_score": 1.32,
-        "economy_score": 85.53,
-        "dot_score": 11.18,
-        "confidence": 30.46
+        "wicket_score": 2.37,
+        "economy_score": 86.73,
+        "dot_score": 15.17,
+        "confidence": 53.08
       }
     }
   },
@@ -1791,14 +1854,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 44.31,
+      "batting": 41.12,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 32.14,
-        "boundary_score": 47.14,
-        "confidence": 48.0
+        "strike_rate_score": 34.95,
+        "average_score": 37.1,
+        "boundary_score": 47.31,
+        "confidence": 74.4
       },
       "bowling": {}
     }
@@ -1834,14 +1898,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 46.74,
+      "batting": 47.04,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 48.57,
-        "boundary_score": 41.43,
-        "confidence": 76.12
+        "strike_rate_score": 50.0,
+        "average_score": 44.62,
+        "boundary_score": 42.47,
+        "confidence": 94.94
       },
       "bowling": {}
     }
@@ -1874,20 +1939,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 55.42,
-      "bowling": 46.38
+      "batting": 55.47,
+      "bowling": 45.75
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 47.86,
-        "boundary_score": 80.0,
-        "confidence": 50.62
+        "strike_rate_score": 49.46,
+        "average_score": 56.99,
+        "boundary_score": 76.34,
+        "confidence": 77.01
       },
       "bowling": {
-        "wicket_score": 55.92,
-        "economy_score": 16.45,
-        "dot_score": 12.5,
-        "confidence": 19.52
+        "wicket_score": 56.87,
+        "economy_score": 25.59,
+        "dot_score": 16.59,
+        "confidence": 36.4
       }
     }
   },
@@ -1920,15 +1986,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.65
+      "bowling": 43.59
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 23.68,
-        "economy_score": 27.63,
-        "dot_score": 75.0,
-        "confidence": 30.04
+        "wicket_score": 26.54,
+        "economy_score": 36.02,
+        "dot_score": 76.3,
+        "confidence": 52.49
       }
     }
   },
@@ -1961,16 +2027,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 50.25
+      "batting": 39.35,
+      "bowling": 48.63
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 3.76,
+        "average_score": 0.54,
+        "boundary_score": 8.6,
+        "confidence": 23.02
+      },
       "bowling": {
-        "wicket_score": 7.89,
-        "economy_score": 71.05,
-        "dot_score": 94.08,
-        "confidence": 63.58
+        "wicket_score": 10.9,
+        "economy_score": 73.46,
+        "dot_score": 94.31,
+        "confidence": 87.81
       }
     }
   },
@@ -2002,15 +2073,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.78
+      "bowling": 45.71
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 30.92,
-        "economy_score": 57.24,
-        "dot_score": 13.82,
-        "confidence": 35.26
+        "wicket_score": 33.65,
+        "economy_score": 62.56,
+        "dot_score": 17.54,
+        "confidence": 59.58
       }
     }
   },
@@ -2042,15 +2113,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 54.18
+      "bowling": 57.98
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 56.58,
-        "economy_score": 44.74,
-        "dot_score": 88.16,
-        "confidence": 51.21
+        "wicket_score": 57.35,
+        "economy_score": 52.61,
+        "dot_score": 89.57,
+        "confidence": 77.58
       }
     }
   },
@@ -2080,14 +2151,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 29.49,
+      "batting": 39.93,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 22.14,
-        "boundary_score": 22.86,
-        "confidence": 74.37
+        "strike_rate_score": 25.81,
+        "average_score": 70.43,
+        "boundary_score": 26.34,
+        "confidence": 94.14
       },
       "bowling": {}
     }
@@ -2119,14 +2191,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 56.97,
+      "batting": 62.31,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 65.0,
-        "boundary_score": 82.86,
-        "confidence": 31.48
+        "strike_rate_score": 64.52,
+        "average_score": 80.65,
+        "boundary_score": 80.65,
+        "confidence": 54.5
       },
       "bowling": {}
     }
@@ -2161,14 +2234,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 41.52,
+      "batting": 44.34,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 37.14,
-        "boundary_score": 42.14,
-        "confidence": 78.14
+        "strike_rate_score": 40.32,
+        "average_score": 51.08,
+        "boundary_score": 43.01,
+        "confidence": 95.79
       },
       "bowling": {}
     }
@@ -2204,14 +2278,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 23.11,
+      "batting": 33.29,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 16.43,
-        "boundary_score": 8.57,
-        "confidence": 73.25
+        "strike_rate_score": 20.97,
+        "average_score": 62.9,
+        "boundary_score": 13.98,
+        "confidence": 93.59
       },
       "bowling": {}
     }
@@ -2243,20 +2318,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 60.24,
-      "bowling": 48.74
+      "batting": 63.69,
+      "bowling": 48.15
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 69.29,
-        "boundary_score": 64.29,
-        "confidence": 59.26
+        "strike_rate_score": 69.89,
+        "average_score": 61.83,
+        "boundary_score": 63.44,
+        "confidence": 84.6
       },
       "bowling": {
-        "wicket_score": 10.53,
-        "economy_score": 83.55,
-        "dot_score": 44.74,
-        "confidence": 36.8
+        "wicket_score": 13.74,
+        "economy_score": 85.31,
+        "dot_score": 44.55,
+        "confidence": 61.55
       }
     }
   },
@@ -2286,14 +2362,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 72.78,
+      "batting": 76.71,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 82.14,
-        "boundary_score": 82.14,
-        "confidence": 70.88
+        "strike_rate_score": 80.11,
+        "average_score": 76.88,
+        "boundary_score": 79.03,
+        "confidence": 92.35
       },
       "bowling": {}
     }
@@ -2326,11 +2403,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 54.37
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 99.53,
+        "economy_score": 25.12,
+        "dot_score": 62.56,
+        "confidence": 30.75
+      }
     }
   },
   "98ae73b1": {
@@ -2361,20 +2443,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 40.87,
-      "bowling": 58.27
+      "batting": 33.61,
+      "bowling": 62.48
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 3.57,
-        "boundary_score": 6.43,
-        "confidence": 20.16
+        "strike_rate_score": 6.99,
+        "average_score": 1.61,
+        "boundary_score": 11.29,
+        "confidence": 37.45
       },
       "bowling": {
-        "wicket_score": 68.42,
-        "economy_score": 59.87,
-        "dot_score": 46.05,
-        "confidence": 78.58
+        "wicket_score": 66.82,
+        "economy_score": 64.93,
+        "dot_score": 46.45,
+        "confidence": 95.96
       }
     }
   },
@@ -2405,15 +2488,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.74
+      "bowling": 49.72
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 59.87,
-        "economy_score": 43.42,
-        "dot_score": 7.89,
-        "confidence": 59.97
+        "wicket_score": 60.66,
+        "economy_score": 51.66,
+        "dot_score": 11.37,
+        "confidence": 85.15
       }
     }
   },
@@ -2442,20 +2525,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 66.79,
-      "bowling": 66.91
+      "batting": 61.2,
+      "bowling": 68.66
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 95.71,
-        "boundary_score": 99.29,
-        "confidence": 35.62
+        "strike_rate_score": 94.09,
+        "average_score": 6.45,
+        "boundary_score": 98.39,
+        "confidence": 60.05
       },
       "bowling": {
-        "wicket_score": 41.45,
-        "economy_score": 98.03,
-        "dot_score": 71.05,
-        "confidence": 84.53
+        "wicket_score": 42.65,
+        "economy_score": 97.63,
+        "dot_score": 72.04,
+        "confidence": 97.95
       }
     }
   },
@@ -2490,15 +2574,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 57.25
+      "bowling": 62.05
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 75.0,
-        "economy_score": 34.87,
-        "dot_score": 84.21,
-        "confidence": 67.19
+        "wicket_score": 73.46,
+        "economy_score": 43.6,
+        "dot_score": 85.78,
+        "confidence": 90.19
       }
     }
   },
@@ -2527,11 +2611,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 57.33,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 66.67,
+        "average_score": 97.85,
+        "boundary_score": 63.98,
+        "confidence": 28.76
+      },
       "bowling": {}
     }
   },
@@ -2563,14 +2652,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 47.86,
+      "batting": 43.51,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 37.86,
-        "boundary_score": 49.29,
-        "confidence": 28.22
+        "strike_rate_score": 40.86,
+        "average_score": 22.58,
+        "boundary_score": 48.92,
+        "confidence": 49.88
       },
       "bowling": {}
     }
@@ -2604,14 +2694,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 39.0,
+      "batting": 36.34,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 30.0,
-        "boundary_score": 34.29,
-        "confidence": 60.15
+        "strike_rate_score": 33.33,
+        "average_score": 33.33,
+        "boundary_score": 36.56,
+        "confidence": 85.29
       },
       "bowling": {}
     }
@@ -2642,20 +2733,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 45.75,
-      "bowling": 46.29
+      "batting": 40.1,
+      "bowling": 46.78
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 42.86,
-        "boundary_score": 37.86,
-        "confidence": 46.46
+        "strike_rate_score": 45.16,
+        "average_score": 19.89,
+        "boundary_score": 39.25,
+        "confidence": 72.79
       },
       "bowling": {
-        "wicket_score": 15.13,
-        "economy_score": 82.89,
-        "dot_score": 29.61,
-        "confidence": 76.16
+        "wicket_score": 18.48,
+        "economy_score": 84.36,
+        "dot_score": 30.33,
+        "confidence": 94.96
       }
     }
   },
@@ -2689,20 +2781,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 70.89,
-      "bowling": 43.07
+      "batting": 66.32,
+      "bowling": 41.22
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 90.71,
-        "boundary_score": 90.0,
-        "confidence": 51.67
+        "strike_rate_score": 87.63,
+        "average_score": 32.26,
+        "boundary_score": 87.1,
+        "confidence": 78.02
       },
       "bowling": {
-        "wicket_score": 19.74,
-        "economy_score": 42.76,
-        "dot_score": 21.71,
-        "confidence": 33.56
+        "wicket_score": 23.7,
+        "economy_score": 51.18,
+        "dot_score": 23.7,
+        "confidence": 57.33
       }
     }
   },
@@ -2735,14 +2828,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 51.92,
+      "batting": 62.57,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 61.43,
-        "boundary_score": 40.71,
-        "confidence": 61.06
+        "strike_rate_score": 61.83,
+        "average_score": 84.41,
+        "boundary_score": 41.94,
+        "confidence": 85.98
       },
       "bowling": {}
     }
@@ -2776,20 +2870,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 62.69,
-      "bowling": 42.6
+      "batting": 65.48,
+      "bowling": 39.43
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 79.29,
-        "boundary_score": 75.71,
-        "confidence": 45.56
+        "strike_rate_score": 77.96,
+        "average_score": 60.22,
+        "boundary_score": 72.58,
+        "confidence": 71.82
       },
       "bowling": {
-        "wicket_score": 63.16,
-        "economy_score": 1.97,
-        "dot_score": 1.32,
-        "confidence": 31.26
+        "wicket_score": 63.03,
+        "economy_score": 4.27,
+        "dot_score": 2.84,
+        "confidence": 54.2
       }
     }
   },
@@ -2822,15 +2917,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 51.96
+      "bowling": 55.79
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 86.84,
-        "economy_score": 25.66,
-        "dot_score": 40.79,
-        "confidence": 61.91
+        "wicket_score": 82.46,
+        "economy_score": 33.65,
+        "dot_score": 40.76,
+        "confidence": 86.61
       }
     }
   },
@@ -2863,15 +2958,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 54.07
+      "bowling": 57.22
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 53.29,
-        "economy_score": 51.32,
-        "dot_score": 69.08,
-        "confidence": 71.93
+        "wicket_score": 54.03,
+        "economy_score": 57.35,
+        "dot_score": 70.14,
+        "confidence": 92.91
       }
     }
   },
@@ -2903,15 +2998,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 39.34
+      "bowling": 36.8
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 51.32,
-        "economy_score": 11.84,
-        "dot_score": 8.55,
-        "confidence": 46.29
+        "wicket_score": 51.18,
+        "economy_score": 17.54,
+        "dot_score": 11.85,
+        "confidence": 72.61
       }
     }
   },
@@ -2943,16 +3038,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 47.13
+      "batting": 37.87,
+      "bowling": 46.61
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 10.22,
+        "average_score": 4.3,
+        "boundary_score": 3.23,
+        "confidence": 28.23
+      },
       "bowling": {
-        "wicket_score": 27.63,
-        "economy_score": 54.61,
-        "dot_score": 37.5,
-        "confidence": 29.84
+        "wicket_score": 30.81,
+        "economy_score": 59.72,
+        "dot_score": 38.39,
+        "confidence": 52.21
       }
     }
   },
@@ -2986,15 +3086,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 50.58
+      "bowling": 52.24
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 38.16,
-        "economy_score": 67.76,
+        "wicket_score": 39.81,
+        "economy_score": 71.09,
         "dot_score": 44.08,
-        "confidence": 49.24
+        "confidence": 75.65
       }
     }
   },
@@ -3026,15 +3126,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 50.82
+      "bowling": 52.81
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 52.63,
-        "economy_score": 63.82,
-        "dot_score": 33.55,
-        "confidence": 24.9
+        "wicket_score": 53.55,
+        "economy_score": 67.77,
+        "dot_score": 33.65,
+        "confidence": 44.94
       }
     }
   },
@@ -3066,15 +3166,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 53.52
+      "bowling": 55.99
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 32.24,
-        "economy_score": 90.79,
-        "dot_score": 61.18,
-        "confidence": 30.79
+        "wicket_score": 34.6,
+        "economy_score": 91.47,
+        "dot_score": 60.19,
+        "confidence": 53.54
       }
     }
   },
@@ -3105,11 +3205,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 44.03,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 37.63,
+        "average_score": 10.75,
+        "boundary_score": 31.72,
+        "confidence": 27.63
+      },
       "bowling": {}
     }
   },
@@ -3142,14 +3247,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 46.57,
+      "batting": 42.73,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 39.29,
-        "boundary_score": 45.0,
-        "confidence": 40.64
+        "strike_rate_score": 41.94,
+        "average_score": 30.11,
+        "boundary_score": 45.16,
+        "confidence": 66.27
       },
       "bowling": {}
     }
@@ -3181,14 +3287,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 60.89,
+      "batting": 65.83,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 66.43,
-        "boundary_score": 60.71,
-        "confidence": 76.97
+        "strike_rate_score": 65.59,
+        "average_score": 72.58,
+        "boundary_score": 60.22,
+        "confidence": 95.31
       },
       "bowling": {}
     }
@@ -3220,14 +3327,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 68.18,
+      "batting": 73.82,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 77.86,
-        "boundary_score": 77.86,
-        "confidence": 65.27
+        "strike_rate_score": 76.88,
+        "average_score": 77.96,
+        "boundary_score": 74.73,
+        "confidence": 88.96
       },
       "bowling": {}
     }
@@ -3261,16 +3369,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 61.11
+      "batting": 54.4,
+      "bowling": 67.72
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 88.71,
+        "average_score": 22.04,
+        "boundary_score": 73.12,
+        "confidence": 28.23
+      },
       "bowling": {
-        "wicket_score": 86.18,
-        "economy_score": 57.89,
-        "dot_score": 73.03,
-        "confidence": 49.96
+        "wicket_score": 81.99,
+        "economy_score": 63.03,
+        "dot_score": 73.93,
+        "confidence": 76.37
       }
     }
   },
@@ -3301,16 +3414,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 46.13
+      "batting": 53.83,
+      "bowling": 47.34
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 85.48,
+        "average_score": 11.83,
+        "boundary_score": 83.33,
+        "confidence": 29.59
+      },
       "bowling": {
-        "wicket_score": 57.89,
-        "economy_score": 19.74,
-        "dot_score": 57.24,
-        "confidence": 51.58
+        "wicket_score": 58.29,
+        "economy_score": 29.38,
+        "dot_score": 57.35,
+        "confidence": 77.93
       }
     }
   },
@@ -3343,16 +3461,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 67.78
+      "batting": 35.68,
+      "bowling": 73.61
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 1.08,
+        "average_score": 2.15,
+        "boundary_score": 1.08,
+        "confidence": 29.47
+      },
       "bowling": {
-        "wicket_score": 71.71,
-        "economy_score": 87.5,
-        "dot_score": 51.32,
-        "confidence": 74.25
+        "wicket_score": 70.14,
+        "economy_score": 89.1,
+        "dot_score": 52.61,
+        "confidence": 94.08
       }
     }
   },
@@ -3383,15 +3506,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 44.24
+      "bowling": 42.18
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 3.95,
-        "economy_score": 78.29,
-        "dot_score": 19.08,
-        "confidence": 43.31
+        "wicket_score": 7.58,
+        "economy_score": 80.09,
+        "dot_score": 21.8,
+        "confidence": 69.35
       }
     }
   },
@@ -3423,15 +3546,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 59.17
+      "bowling": 62.79
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 46.71,
-        "economy_score": 76.97,
-        "dot_score": 80.92,
-        "confidence": 58.55
+        "wicket_score": 47.39,
+        "economy_score": 79.15,
+        "dot_score": 81.52,
+        "confidence": 84.04
       }
     }
   },
@@ -3463,15 +3586,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 42.98
+      "bowling": 38.23
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 25.0,
-        "economy_score": 3.95,
-        "dot_score": 5.92,
-        "confidence": 18.84
+        "wicket_score": 27.96,
+        "economy_score": 7.11,
+        "dot_score": 8.06,
+        "confidence": 35.27
       }
     }
   },
@@ -3504,15 +3627,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 46.78
+      "bowling": 44.78
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 40.13,
-        "economy_score": 14.47,
-        "dot_score": 57.89,
-        "confidence": 19.39
+        "wicket_score": 41.23,
+        "economy_score": 20.85,
+        "dot_score": 57.82,
+        "confidence": 36.18
       }
     }
   },
@@ -3543,20 +3666,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 53.28,
-      "bowling": 60.89
+      "batting": 48.34,
+      "bowling": 62.82
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 57.86,
-        "boundary_score": 76.43,
-        "confidence": 21.46
+        "strike_rate_score": 58.6,
+        "average_score": 5.91,
+        "boundary_score": 73.66,
+        "confidence": 39.55
       },
       "bowling": {
-        "wicket_score": 34.21,
-        "economy_score": 94.74,
-        "dot_score": 65.13,
-        "confidence": 74.54
+        "wicket_score": 36.02,
+        "economy_score": 94.31,
+        "dot_score": 64.45,
+        "confidence": 94.22
       }
     }
   },
@@ -3586,15 +3710,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 77.9
+      "bowling": 86.72
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 92.11,
-        "economy_score": 94.08,
-        "dot_score": 82.89,
-        "confidence": 67.95
+        "wicket_score": 89.57,
+        "economy_score": 93.84,
+        "dot_score": 84.36,
+        "confidence": 90.66
       }
     }
   },
@@ -3628,15 +3752,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.66
+      "bowling": 44.07
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 34.87,
-        "economy_score": 20.39,
-        "dot_score": 73.68,
-        "confidence": 33.02
+        "wicket_score": 36.49,
+        "economy_score": 29.86,
+        "dot_score": 74.41,
+        "confidence": 56.61
       }
     }
   },
@@ -3666,14 +3790,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 73.82,
+      "batting": 82.45,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 87.14,
-        "boundary_score": 74.29,
-        "confidence": 74.45
+        "strike_rate_score": 83.87,
+        "average_score": 94.09,
+        "boundary_score": 71.51,
+        "confidence": 94.17
       },
       "bowling": {}
     }
@@ -3705,11 +3830,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 45.86,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 31.72,
+        "average_score": 34.41,
+        "boundary_score": 49.46,
+        "confidence": 29.71
+      },
       "bowling": {}
     }
   },
@@ -3743,14 +3873,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 48.71,
+      "batting": 59.52,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 51.43,
-        "boundary_score": 43.57,
-        "confidence": 75.49
+        "strike_rate_score": 52.15,
+        "average_score": 83.87,
+        "boundary_score": 44.09,
+        "confidence": 94.66
       },
       "bowling": {}
     }
@@ -3784,14 +3915,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 53.47,
+      "batting": 52.58,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 57.14,
-        "boundary_score": 57.14,
-        "confidence": 48.56
+        "strike_rate_score": 58.06,
+        "average_score": 43.01,
+        "boundary_score": 57.53,
+        "confidence": 74.97
       },
       "bowling": {}
     }
@@ -3824,14 +3956,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 43.68,
+      "batting": 43.18,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 35.71,
-        "boundary_score": 21.43,
-        "confidence": 31.61
+        "strike_rate_score": 38.71,
+        "average_score": 44.09,
+        "boundary_score": 24.73,
+        "confidence": 54.69
       },
       "bowling": {}
     }
@@ -3866,15 +3999,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 51.56
+      "bowling": 53.87
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 51.97,
-        "economy_score": 53.95,
-        "dot_score": 56.58,
-        "confidence": 42.24
+        "wicket_score": 52.13,
+        "economy_score": 59.24,
+        "dot_score": 56.87,
+        "confidence": 68.12
       }
     }
   },
@@ -3910,15 +4043,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 44.26
+      "bowling": 43.7
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 17.11,
-        "economy_score": 42.11,
-        "dot_score": 85.53,
-        "confidence": 62.35
+        "wicket_score": 20.85,
+        "economy_score": 50.71,
+        "dot_score": 87.2,
+        "confidence": 86.93
       }
     }
   },
@@ -3951,15 +4084,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 48.79
+      "bowling": 51.16
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 48.68,
-        "economy_score": 36.18,
-        "dot_score": 71.71,
-        "confidence": 70.83
+        "wicket_score": 49.29,
+        "economy_score": 45.5,
+        "dot_score": 72.51,
+        "confidence": 92.32
       }
     }
   },
@@ -3989,14 +4122,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 43.71,
+      "batting": 60.72,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 46.43,
-        "boundary_score": 38.57,
-        "confidence": 93.75
+        "strike_rate_score": 47.85,
+        "average_score": 96.24,
+        "boundary_score": 39.78,
+        "confidence": 99.69
       },
       "bowling": {}
     }
@@ -4028,14 +4162,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 65.02,
+      "batting": 68.28,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 70.0,
-        "boundary_score": 79.29,
-        "confidence": 63.33
+        "strike_rate_score": 70.43,
+        "average_score": 68.28,
+        "boundary_score": 75.81,
+        "confidence": 87.63
       },
       "bowling": {}
     }
@@ -4068,20 +4203,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 36.98,
-      "bowling": 43.86
+      "batting": 43.94,
+      "bowling": 45.88
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 38.57,
-        "boundary_score": 17.86,
-        "confidence": 66.03
+        "strike_rate_score": 41.4,
+        "average_score": 60.75,
+        "boundary_score": 21.51,
+        "confidence": 89.45
       },
       "bowling": {
-        "wicket_score": 25.66,
-        "economy_score": 72.37,
-        "dot_score": 16.45,
-        "confidence": 81.81
+        "wicket_score": 28.91,
+        "economy_score": 74.41,
+        "dot_score": 19.91,
+        "confidence": 97.13
       }
     }
   },
@@ -4114,15 +4250,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 50.7
+      "bowling": 54.31
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 94.08,
-        "economy_score": 33.55,
-        "dot_score": 9.21,
-        "confidence": 24.03
+        "wicket_score": 91.47,
+        "economy_score": 42.18,
+        "dot_score": 12.32,
+        "confidence": 43.59
       }
     }
   },
@@ -4156,11 +4292,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 49.43
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 5.69,
+        "economy_score": 88.15,
+        "dot_score": 66.82,
+        "confidence": 26.35
+      }
     }
   },
   "1abb78f8": {
@@ -4195,15 +4336,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.28
+      "bowling": 45.71
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 79.61,
-        "economy_score": 7.24,
-        "dot_score": 36.18,
-        "confidence": 58.77
+        "wicket_score": 77.25,
+        "economy_score": 11.85,
+        "dot_score": 36.02,
+        "confidence": 84.21
       }
     }
   },
@@ -4237,15 +4378,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 47.28
+      "bowling": 46.91
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 61.84,
-        "economy_score": 13.82,
-        "dot_score": 60.53,
-        "confidence": 35.62
+        "wicket_score": 62.09,
+        "economy_score": 19.91,
+        "dot_score": 59.72,
+        "confidence": 60.05
       }
     }
   },
@@ -4277,14 +4418,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 50.61,
+      "batting": 61.18,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 52.86,
-        "boundary_score": 47.86,
-        "confidence": 71.0
+        "strike_rate_score": 53.76,
+        "average_score": 85.48,
+        "boundary_score": 47.85,
+        "confidence": 92.42
       },
       "bowling": {}
     }
@@ -4317,14 +4459,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 39.8,
+      "batting": 34.9,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 17.14,
-        "boundary_score": 30.0,
-        "confidence": 36.82
+        "strike_rate_score": 21.51,
+        "average_score": 26.88,
+        "boundary_score": 33.33,
+        "confidence": 61.58
       },
       "bowling": {}
     }
@@ -4357,15 +4500,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 64.46
+      "bowling": 72.18
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 81.58,
-        "economy_score": 80.92,
-        "dot_score": 96.71,
-        "confidence": 42.1
+        "wicket_score": 78.67,
+        "economy_score": 81.99,
+        "dot_score": 96.21,
+        "confidence": 67.96
       }
     }
   },
@@ -4402,15 +4545,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 41.1
+      "bowling": 42.39
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 59.21,
-        "economy_score": 17.11,
-        "dot_score": 24.34,
-        "confidence": 60.97
+        "wicket_score": 59.72,
+        "economy_score": 26.07,
+        "dot_score": 25.59,
+        "confidence": 85.91
       }
     }
   },
@@ -4441,20 +4584,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 43.34,
-      "bowling": 42.6
+      "batting": 40.71,
+      "bowling": 39.03
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 26.43,
-        "boundary_score": 4.29,
-        "confidence": 20.55
+        "strike_rate_score": 29.57,
+        "average_score": 29.57,
+        "boundary_score": 9.68,
+        "confidence": 38.07
       },
       "bowling": {
-        "wicket_score": 5.92,
-        "economy_score": 48.68,
-        "dot_score": 4.61,
-        "confidence": 27.15
+        "wicket_score": 9.0,
+        "economy_score": 55.45,
+        "dot_score": 7.11,
+        "confidence": 48.31
       }
     }
   },
@@ -4490,15 +4634,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 53.09
+      "bowling": 56.17
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 65.79,
-        "economy_score": 29.61,
-        "dot_score": 81.58,
-        "confidence": 69.01
+        "wicket_score": 64.93,
+        "economy_score": 37.91,
+        "dot_score": 82.46,
+        "confidence": 91.29
       }
     }
   },
@@ -4531,15 +4675,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 59.78
+      "bowling": 66.57
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 85.53,
-        "economy_score": 76.32,
-        "dot_score": 93.42,
-        "confidence": 29.28
+        "wicket_score": 81.52,
+        "economy_score": 78.67,
+        "dot_score": 93.84,
+        "confidence": 51.41
       }
     }
   },
@@ -4570,11 +4714,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 48.96
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 11.85,
+        "economy_score": 82.94,
+        "dot_score": 53.08,
+        "confidence": 29.35
+      }
     }
   },
   "d8b2f218": {
@@ -4606,11 +4755,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 40.11
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 15.64,
+        "economy_score": 14.69,
+        "dot_score": 49.29,
+        "confidence": 33.3
+      }
     }
   },
   "dcf81436": {
@@ -4641,15 +4795,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.44
+      "bowling": 46.36
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 53.95,
-        "economy_score": 32.89,
-        "dot_score": 17.11,
-        "confidence": 38.49
+        "wicket_score": 54.98,
+        "economy_score": 41.23,
+        "dot_score": 20.38,
+        "confidence": 63.67
       }
     }
   },
@@ -4681,11 +4835,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 50.13
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 0.47,
+        "economy_score": 96.68,
+        "dot_score": 77.25,
+        "confidence": 27.87
+      }
     }
   },
   "d027ba9f": {
@@ -4714,14 +4873,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 36.62,
+      "batting": 45.85,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 25.71,
-        "boundary_score": 18.57,
-        "confidence": 49.28
+        "strike_rate_score": 29.03,
+        "average_score": 84.95,
+        "boundary_score": 22.58,
+        "confidence": 75.69
       },
       "bowling": {}
     }
@@ -4755,15 +4915,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 49.57
+      "bowling": 51.59
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 55.26,
-        "economy_score": 23.68,
-        "dot_score": 88.82,
-        "confidence": 65.77
+        "wicket_score": 56.4,
+        "economy_score": 32.23,
+        "dot_score": 90.05,
+        "confidence": 89.28
       }
     }
   },
@@ -4792,14 +4952,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 47.59,
+      "batting": 57.9,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 41.43,
-        "boundary_score": 51.43,
-        "confidence": 52.69
+        "strike_rate_score": 44.09,
+        "average_score": 92.47,
+        "boundary_score": 51.08,
+        "confidence": 78.97
       },
       "bowling": {}
     }
@@ -4830,11 +4991,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 41.22,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 18.82,
+        "average_score": 19.35,
+        "boundary_score": 25.81,
+        "confidence": 29.65
+      },
       "bowling": {}
     }
   },
@@ -4866,16 +5032,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 46.19
+      "batting": 45.81,
+      "bowling": 47.17
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 48.92,
+        "average_score": 12.9,
+        "boundary_score": 32.8,
+        "confidence": 27.75
+      },
       "bowling": {
-        "wicket_score": 62.5,
-        "economy_score": 26.97,
-        "dot_score": 22.37,
-        "confidence": 39.18
+        "wicket_score": 62.56,
+        "economy_score": 34.6,
+        "dot_score": 24.17,
+        "confidence": 64.51
       }
     }
   },
@@ -4905,20 +5076,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 43.2,
-      "bowling": 50.82
+      "batting": 37.86,
+      "bowling": 52.42
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 23.57,
-        "boundary_score": 14.29,
-        "confidence": 22.55
+        "strike_rate_score": 26.88,
+        "average_score": 11.29,
+        "boundary_score": 18.82,
+        "confidence": 41.29
       },
       "bowling": {
-        "wicket_score": 26.97,
-        "economy_score": 81.58,
-        "dot_score": 42.11,
-        "confidence": 44.77
+        "wicket_score": 30.33,
+        "economy_score": 83.41,
+        "dot_score": 42.65,
+        "confidence": 70.96
       }
     }
   },
@@ -4951,15 +5123,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 58.73
+      "bowling": 65.69
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 97.37,
-        "economy_score": 25.0,
-        "dot_score": 77.63,
-        "confidence": 60.34
+        "wicket_score": 96.21,
+        "economy_score": 33.18,
+        "dot_score": 78.67,
+        "confidence": 85.44
       }
     }
   },
@@ -4991,15 +5163,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 55.83
+      "bowling": 60.17
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 67.76,
-        "economy_score": 46.71,
-        "dot_score": 95.39,
-        "confidence": 39.2
+        "wicket_score": 66.35,
+        "economy_score": 54.03,
+        "dot_score": 95.26,
+        "confidence": 64.54
       }
     }
   },
@@ -5031,20 +5203,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 48.71,
-      "bowling": 44.72
+      "batting": 44.82,
+      "bowling": 42.1
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 49.29,
-        "boundary_score": 37.14,
-        "confidence": 23.08
+        "strike_rate_score": 50.54,
+        "average_score": 15.59,
+        "boundary_score": 38.71,
+        "confidence": 42.11
       },
       "bowling": {
-        "wicket_score": 5.26,
-        "economy_score": 69.08,
-        "dot_score": 30.92,
-        "confidence": 37.52
+        "wicket_score": 8.53,
+        "economy_score": 72.04,
+        "dot_score": 31.28,
+        "confidence": 62.47
       }
     }
   },
@@ -5078,15 +5251,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 50.0
+      "bowling": 54.19
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 75.66,
-        "economy_score": 38.82,
-        "dot_score": 21.05,
-        "confidence": 46.95
+        "wicket_score": 73.93,
+        "economy_score": 47.39,
+        "dot_score": 23.22,
+        "confidence": 73.31
       }
     }
   },
@@ -5118,11 +5291,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 44.21
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 31.75,
+        "economy_score": 27.01,
+        "dot_score": 35.07,
+        "confidence": 29.47
+      }
     }
   },
   "5fa06777": {
@@ -5154,20 +5332,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 37.49,
-      "bowling": 50.22
+      "batting": 32.27,
+      "bowling": 50.29
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 13.57,
-        "boundary_score": 5.71,
-        "confidence": 31.61
+        "strike_rate_score": 18.28,
+        "average_score": 20.97,
+        "boundary_score": 10.75,
+        "confidence": 54.69
       },
       "bowling": {
-        "wicket_score": 16.45,
-        "economy_score": 67.11,
-        "dot_score": 84.87,
-        "confidence": 55.85
+        "wicket_score": 20.38,
+        "economy_score": 70.62,
+        "dot_score": 86.26,
+        "confidence": 81.79
       }
     }
   },
@@ -5201,15 +5380,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 46.97
+      "bowling": 45.8
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 35.53,
-        "economy_score": 30.26,
-        "dot_score": 66.45,
-        "confidence": 29.16
+        "wicket_score": 36.97,
+        "economy_score": 38.39,
+        "dot_score": 65.4,
+        "confidence": 51.24
       }
     }
   },
@@ -5238,14 +5417,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 46.04,
+      "batting": 51.75,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 27.14,
+        "strike_rate_score": 30.11,
+        "average_score": 94.62,
         "boundary_score": 50.0,
-        "confidence": 28.88
+        "confidence": 50.84
       },
       "bowling": {}
     }
@@ -5279,20 +5459,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 52.92,
-      "bowling": 45.17
+      "batting": 50.56,
+      "bowling": 43.39
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 59.29,
-        "boundary_score": 59.29,
-        "confidence": 31.42
+        "strike_rate_score": 59.68,
+        "average_score": 31.18,
+        "boundary_score": 59.14,
+        "confidence": 54.43
       },
       "bowling": {
-        "wicket_score": 13.82,
-        "economy_score": 61.84,
-        "dot_score": 14.47,
-        "confidence": 28.68
+        "wicket_score": 17.06,
+        "economy_score": 66.35,
+        "dot_score": 18.01,
+        "confidence": 50.55
       }
     }
   },
@@ -5324,14 +5505,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 33.82,
+      "batting": 35.7,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 12.14,
-        "boundary_score": 3.57,
-        "confidence": 39.2
+        "strike_rate_score": 16.67,
+        "average_score": 59.68,
+        "boundary_score": 8.06,
+        "confidence": 64.54
       },
       "bowling": {}
     }
@@ -5365,15 +5547,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 51.97
+      "bowling": 55.6
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 63.82,
-        "economy_score": 40.13,
-        "dot_score": 59.21,
-        "confidence": 57.48
+        "wicket_score": 63.51,
+        "economy_score": 48.34,
+        "dot_score": 58.77,
+        "confidence": 83.16
       }
     }
   },
@@ -5407,15 +5589,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 49.67
+      "bowling": 55.27
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 92.76,
-        "economy_score": 21.05,
-        "dot_score": 19.74,
-        "confidence": 63.61
+        "wicket_score": 90.05,
+        "economy_score": 30.33,
+        "dot_score": 22.27,
+        "confidence": 87.83
       }
     }
   },
@@ -5449,15 +5631,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 47.26
+      "bowling": 47.97
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 76.97,
-        "economy_score": 11.18,
-        "dot_score": 46.71,
-        "confidence": 50.76
+        "wicket_score": 74.88,
+        "economy_score": 16.59,
+        "dot_score": 46.92,
+        "confidence": 77.14
       }
     }
   },
@@ -5492,15 +5674,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 42.65
+      "bowling": 38.49
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 36.84,
-        "economy_score": 5.92,
-        "dot_score": 9.87,
-        "confidence": 23.78
+        "wicket_score": 38.39,
+        "economy_score": 10.43,
+        "dot_score": 12.8,
+        "confidence": 43.21
       }
     }
   },
@@ -5531,11 +5713,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 52.52,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 54.84,
+        "average_score": 47.85,
+        "boundary_score": 79.57,
+        "confidence": 32.8
+      },
       "bowling": {}
     }
   },
@@ -5567,15 +5754,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.42
+      "bowling": 44.29
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 65.13,
-        "economy_score": 13.16,
-        "dot_score": 5.26,
-        "confidence": 25.95
+        "wicket_score": 64.45,
+        "economy_score": 18.96,
+        "dot_score": 7.58,
+        "confidence": 46.52
       }
     }
   },
@@ -5606,20 +5793,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 43.67,
-      "bowling": 54.51
+      "batting": 39.51,
+      "bowling": 61.26
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 34.29,
-        "boundary_score": 32.14,
-        "confidence": 38.22
+        "strike_rate_score": 37.1,
+        "average_score": 26.34,
+        "boundary_score": 34.95,
+        "confidence": 63.33
       },
       "bowling": {
-        "wicket_score": 90.79,
-        "economy_score": 40.79,
-        "dot_score": 18.42,
-        "confidence": 71.4
+        "wicket_score": 87.2,
+        "economy_score": 49.29,
+        "dot_score": 21.33,
+        "confidence": 92.63
       }
     }
   },
@@ -5653,14 +5841,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 55.92,
+      "batting": 70.17,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 60.71,
-        "boundary_score": 52.14,
-        "confidence": 81.27
+        "strike_rate_score": 61.29,
+        "average_score": 99.46,
+        "boundary_score": 51.61,
+        "confidence": 96.95
       },
       "bowling": {}
     }
@@ -5694,20 +5883,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 39.57,
-      "bowling": 52.68
+      "batting": 32.16,
+      "bowling": 53.65
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 9.29,
-        "boundary_score": 5.0,
-        "confidence": 24.57
+        "strike_rate_score": 13.98,
+        "average_score": 2.69,
+        "boundary_score": 10.22,
+        "confidence": 44.43
       },
       "bowling": {
-        "wicket_score": 18.42,
-        "economy_score": 92.76,
-        "dot_score": 43.42,
-        "confidence": 84.83
+        "wicket_score": 22.27,
+        "economy_score": 92.89,
+        "dot_score": 43.6,
+        "confidence": 98.03
       }
     }
   },
@@ -5739,11 +5929,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 48.62
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 43.13,
+        "economy_score": 49.76,
+        "dot_score": 41.71,
+        "confidence": 31.04
+      }
     }
   },
   "372455c4": {
@@ -5776,14 +5971,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 50.91,
+      "batting": 56.25,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 47.14,
-        "boundary_score": 57.86,
-        "confidence": 63.98
+        "strike_rate_score": 48.39,
+        "average_score": 70.97,
+        "boundary_score": 58.06,
+        "confidence": 88.09
       },
       "bowling": {}
     }
@@ -5817,14 +6013,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 51.09,
+      "batting": 49.0,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 55.0,
-        "boundary_score": 56.43,
-        "confidence": 19.52
+        "strike_rate_score": 56.45,
+        "average_score": 25.81,
+        "boundary_score": 56.45,
+        "confidence": 36.4
       },
       "bowling": {}
     }
@@ -5854,14 +6051,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 56.95,
+      "batting": 63.82,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 76.43,
-        "boundary_score": 65.0,
-        "confidence": 31.78
+        "strike_rate_score": 75.81,
+        "average_score": 81.18,
+        "boundary_score": 64.52,
+        "confidence": 54.92
       },
       "bowling": {}
     }
@@ -5892,20 +6090,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 72.44,
-      "bowling": 50.88
+      "batting": 75.18,
+      "bowling": 54.46
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 98.57,
-        "boundary_score": 100.0,
-        "confidence": 45.66
+        "strike_rate_score": 97.85,
+        "average_score": 54.3,
+        "boundary_score": 98.92,
+        "confidence": 71.94
       },
       "bowling": {
-        "wicket_score": 100.0,
-        "economy_score": 9.21,
-        "dot_score": 40.13,
-        "confidence": 51.69
+        "wicket_score": 98.58,
+        "economy_score": 13.27,
+        "dot_score": 40.28,
+        "confidence": 78.04
       }
     }
   },
@@ -5937,15 +6136,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 46.3
+      "bowling": 44.05
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 8.55,
-        "economy_score": 46.05,
-        "dot_score": 52.63,
-        "confidence": 20.96
+        "wicket_score": 11.37,
+        "economy_score": 53.55,
+        "dot_score": 54.03,
+        "confidence": 38.74
       }
     }
   },
@@ -5977,15 +6176,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 51.51
+      "bowling": 55.32
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 76.32,
-        "economy_score": 50.0,
-        "dot_score": 20.39,
-        "confidence": 32.75
+        "wicket_score": 74.41,
+        "economy_score": 56.4,
+        "dot_score": 22.75,
+        "confidence": 56.25
       }
     }
   },
@@ -6015,14 +6214,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 59.33,
+      "batting": 71.91,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 68.57,
-        "boundary_score": 54.29,
-        "confidence": 72.59
+        "strike_rate_score": 68.28,
+        "average_score": 95.7,
+        "boundary_score": 53.23,
+        "confidence": 93.26
       },
       "bowling": {}
     }
@@ -6053,15 +6253,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 48.76
+      "bowling": 48.75
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 43.42,
-        "economy_score": 30.92,
-        "dot_score": 74.34,
-        "confidence": 23.05
+        "wicket_score": 45.02,
+        "economy_score": 38.86,
+        "dot_score": 74.88,
+        "confidence": 42.06
       }
     }
   },
@@ -6092,14 +6292,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 32.95,
+      "batting": 32.31,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 15.0,
-        "boundary_score": 28.57,
-        "confidence": 57.67
+        "strike_rate_score": 19.89,
+        "average_score": 41.94,
+        "boundary_score": 31.18,
+        "confidence": 83.32
       },
       "bowling": {}
     }
@@ -6131,14 +6332,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 67.16,
+      "batting": 78.33,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 96.43,
-        "boundary_score": 88.57,
-        "confidence": 39.64
+        "strike_rate_score": 94.62,
+        "average_score": 96.77,
+        "boundary_score": 86.02,
+        "confidence": 65.06
       },
       "bowling": {}
     }
@@ -6170,15 +6372,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 59.28
+      "bowling": 65.2
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 77.63,
-        "economy_score": 49.34,
-        "dot_score": 94.74,
-        "confidence": 47.04
+        "wicket_score": 75.83,
+        "economy_score": 55.92,
+        "dot_score": 94.79,
+        "confidence": 73.4
       }
     }
   },
@@ -6208,14 +6410,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 62.85,
+      "batting": 60.2,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 78.57,
-        "boundary_score": 87.14,
-        "confidence": 40.14
+        "strike_rate_score": 77.42,
+        "average_score": 32.8,
+        "boundary_score": 84.95,
+        "confidence": 65.67
       },
       "bowling": {}
     }
@@ -6247,20 +6450,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 33.12,
-      "bowling": 49.06
+      "batting": 44.6,
+      "bowling": 48.2
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 22.86,
-        "boundary_score": 2.86,
-        "confidence": 48.02
+        "strike_rate_score": 26.34,
+        "average_score": 93.55,
+        "boundary_score": 7.53,
+        "confidence": 74.42
       },
       "bowling": {
-        "wicket_score": 4.61,
-        "economy_score": 86.18,
-        "dot_score": 48.68,
-        "confidence": 23.75
+        "wicket_score": 8.06,
+        "economy_score": 87.2,
+        "dot_score": 48.82,
+        "confidence": 43.16
       }
     }
   },
@@ -6291,11 +6495,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 49.02,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 66.13,
+        "average_score": 8.06,
+        "boundary_score": 54.3,
+        "confidence": 26.72
+      },
       "bowling": {}
     }
   },
@@ -6330,15 +6539,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 46.08
+      "bowling": 44.92
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 19.08,
-        "economy_score": 59.21,
-        "dot_score": 26.97,
-        "confidence": 29.47
+        "wicket_score": 23.22,
+        "economy_score": 63.98,
+        "dot_score": 27.49,
+        "confidence": 51.69
       }
     }
   },
@@ -6370,15 +6579,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 54.32
+      "bowling": 59.72
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 99.34,
-        "economy_score": 39.47,
-        "dot_score": 70.39,
-        "confidence": 22.03
+        "wicket_score": 98.1,
+        "economy_score": 47.87,
+        "dot_score": 71.56,
+        "confidence": 40.45
       }
     }
   },
@@ -6410,15 +6619,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 51.13
+      "bowling": 54.1
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 73.68,
-        "economy_score": 18.42,
-        "dot_score": 76.97,
-        "confidence": 50.46
+        "wicket_score": 72.04,
+        "economy_score": 27.96,
+        "dot_score": 78.2,
+        "confidence": 76.85
       }
     }
   },
@@ -6449,20 +6658,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 55.15,
-      "bowling": 55.53
+      "batting": 51.29,
+      "bowling": 60.22
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 63.57,
-        "boundary_score": 75.0,
-        "confidence": 28.39
+        "strike_rate_score": 63.44,
+        "average_score": 21.51,
+        "boundary_score": 72.04,
+        "confidence": 50.13
       },
       "bowling": {
-        "wicket_score": 57.24,
-        "economy_score": 91.45,
-        "dot_score": 48.03,
-        "confidence": 28.97
+        "wicket_score": 57.82,
+        "economy_score": 91.94,
+        "dot_score": 48.34,
+        "confidence": 50.96
       }
     }
   },
@@ -6492,16 +6702,22 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 70.4,
-      "bowling": 0
+      "batting": 75.14,
+      "bowling": 39.89
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 97.86,
-        "boundary_score": 97.86,
-        "confidence": 42.63
+        "strike_rate_score": 96.77,
+        "average_score": 63.44,
+        "boundary_score": 96.24,
+        "confidence": 68.57
       },
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 3.79,
+        "economy_score": 23.7,
+        "dot_score": 2.37,
+        "confidence": 26.29
+      }
     }
   },
   "a2f46292": {
@@ -6532,15 +6748,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 53.71
+      "bowling": 57.54
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 82.89,
-        "economy_score": 17.76,
-        "dot_score": 86.84,
-        "confidence": 48.62
+        "wicket_score": 79.62,
+        "economy_score": 27.49,
+        "dot_score": 88.15,
+        "confidence": 75.03
       }
     }
   },
@@ -6571,14 +6787,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 60.08,
+      "batting": 61.56,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 84.29,
-        "boundary_score": 72.14,
-        "confidence": 34.27
+        "strike_rate_score": 81.72,
+        "average_score": 50.0,
+        "boundary_score": 69.89,
+        "confidence": 58.28
       },
       "bowling": {}
     }
@@ -6610,14 +6827,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 59.81,
+      "batting": 65.27,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 73.57,
-        "boundary_score": 70.0,
-        "confidence": 44.32
+        "strike_rate_score": 73.12,
+        "average_score": 71.51,
+        "boundary_score": 68.28,
+        "confidence": 70.48
       },
       "bowling": {}
     }
@@ -6650,15 +6868,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 44.67
+      "bowling": 41.03
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 6.58,
-        "economy_score": 22.37,
-        "dot_score": 82.24,
-        "confidence": 24.24
+        "wicket_score": 9.95,
+        "economy_score": 31.28,
+        "dot_score": 83.89,
+        "confidence": 43.92
       }
     }
   },
@@ -6689,14 +6907,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 60.72,
+      "batting": 67.79,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 75.71,
-        "boundary_score": 84.29,
-        "confidence": 36.77
+        "strike_rate_score": 75.27,
+        "average_score": 82.8,
+        "boundary_score": 82.26,
+        "confidence": 61.52
       },
       "bowling": {}
     }
@@ -6730,11 +6949,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 47.7
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 88.15,
+        "economy_score": 3.79,
+        "dot_score": 13.27,
+        "confidence": 33.63
+      }
     }
   },
   "3241e3fd": {
@@ -6765,14 +6989,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 70.66,
+      "batting": 75.52,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 94.29,
-        "boundary_score": 95.71,
-        "confidence": 46.05
+        "strike_rate_score": 92.47,
+        "average_score": 67.74,
+        "boundary_score": 93.55,
+        "confidence": 72.36
       },
       "bowling": {}
     }
@@ -6804,20 +7029,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 49.75,
-      "bowling": 40.1
+      "batting": 48.55,
+      "bowling": 36.14
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 52.14,
-        "boundary_score": 44.29,
-        "confidence": 25.35
+        "strike_rate_score": 53.23,
+        "average_score": 37.63,
+        "boundary_score": 44.62,
+        "confidence": 45.62
       },
       "bowling": {
-        "wicket_score": 50.0,
-        "economy_score": 4.61,
-        "dot_score": 15.79,
-        "confidence": 39.59
+        "wicket_score": 50.24,
+        "economy_score": 8.06,
+        "dot_score": 18.96,
+        "confidence": 65.01
       }
     }
   },
@@ -6848,15 +7074,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 62.27
+      "bowling": 67.97
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 73.03,
-        "economy_score": 73.68,
-        "dot_score": 63.16,
-        "confidence": 57.55
+        "wicket_score": 71.56,
+        "economy_score": 75.36,
+        "dot_score": 61.61,
+        "confidence": 83.22
       }
     }
   },
@@ -6886,11 +7112,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 38.62,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 0.54,
+        "average_score": 3.76,
+        "boundary_score": 0.54,
+        "confidence": 23.47
+      },
       "bowling": {}
     }
   },
@@ -6921,15 +7152,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 51.36
+      "bowling": 52.8
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 32.89,
-        "economy_score": 80.26,
-        "dot_score": 51.97,
-        "confidence": 24.06
+        "wicket_score": 35.07,
+        "economy_score": 81.52,
+        "dot_score": 53.55,
+        "confidence": 43.64
       }
     }
   },
@@ -6959,11 +7190,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 50.46
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 72.51,
+        "economy_score": 21.33,
+        "dot_score": 70.62,
+        "confidence": 26.29
+      }
     }
   },
   "b0946605": {
@@ -6994,11 +7230,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 47.31
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 59.24,
+        "economy_score": 11.37,
+        "dot_score": 66.35,
+        "confidence": 30.41
+      }
     }
   },
   "04a418e8": {
@@ -7026,16 +7267,22 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 57.83,
-      "bowling": 0
+      "batting": 56.94,
+      "bowling": 39.4
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 70.71,
-        "boundary_score": 67.14,
-        "confidence": 40.6
+        "strike_rate_score": 70.97,
+        "average_score": 39.25,
+        "boundary_score": 66.13,
+        "confidence": 66.21
       },
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 3.32,
+        "economy_score": 7.58,
+        "dot_score": 0.47,
+        "confidence": 23.34
+      }
     }
   },
   "50c6bc2b": {
@@ -7066,16 +7313,22 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 59.89,
-      "bowling": 0
+      "batting": 60.12,
+      "bowling": 43.53
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 91.43,
-        "boundary_score": 90.71,
-        "confidence": 24.03
+        "strike_rate_score": 88.17,
+        "average_score": 38.71,
+        "boundary_score": 87.63,
+        "confidence": 43.59
       },
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 27.01,
+        "economy_score": 23.22,
+        "dot_score": 1.9,
+        "confidence": 22.89
+      }
     }
   },
   "244048f6": {
@@ -7105,15 +7358,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 49.19
+      "bowling": 50.97
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 82.24,
-        "economy_score": 12.5,
-        "dot_score": 53.29,
-        "confidence": 55.74
+        "wicket_score": 79.15,
+        "economy_score": 18.48,
+        "dot_score": 54.5,
+        "confidence": 81.7
       }
     }
   },
@@ -7146,15 +7399,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 64.28
+      "bowling": 68.24
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 39.47,
-        "economy_score": 96.71,
-        "dot_score": 100.0,
-        "confidence": 58.34
+        "wicket_score": 40.76,
+        "economy_score": 96.21,
+        "dot_score": 99.53,
+        "confidence": 83.86
       }
     }
   },
@@ -7185,15 +7438,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 47.66
+      "bowling": 47.49
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 28.95,
-        "economy_score": 58.55,
-        "dot_score": 34.87,
-        "confidence": 29.11
+        "wicket_score": 32.23,
+        "economy_score": 63.51,
+        "dot_score": 34.6,
+        "confidence": 51.16
       }
     }
   },
@@ -7225,11 +7478,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 52.84,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 69.35,
+        "average_score": 36.02,
+        "boundary_score": 76.88,
+        "confidence": 26.16
+      },
       "bowling": {}
     }
   },
@@ -7260,11 +7518,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 47.14
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 48.34,
+        "economy_score": 28.44,
+        "dot_score": 31.75,
+        "confidence": 23.6
+      }
     }
   },
   "9418198b": {
@@ -7293,14 +7556,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 66.55,
+      "batting": 70.82,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 92.86,
-        "boundary_score": 95.0,
-        "confidence": 37.85
+        "strike_rate_score": 90.32,
+        "average_score": 64.52,
+        "boundary_score": 93.01,
+        "confidence": 62.87
       },
       "bowling": {}
     }
@@ -7333,11 +7597,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 47.49
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 44.55,
+        "economy_score": 39.81,
+        "dot_score": 36.97,
+        "confidence": 29.53
+      }
     }
   },
   "acdc62f5": {
@@ -7368,15 +7637,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 50.81
+      "bowling": 52.71
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 80.92,
-        "economy_score": 15.79,
-        "dot_score": 67.76,
-        "confidence": 36.31
+        "wicket_score": 78.2,
+        "economy_score": 22.75,
+        "dot_score": 67.77,
+        "confidence": 60.94
       }
     }
   },
@@ -7409,15 +7678,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.96
+      "bowling": 47.37
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 45.39,
-        "economy_score": 41.45,
-        "dot_score": 36.84,
-        "confidence": 51.23
+        "wicket_score": 46.45,
+        "economy_score": 50.24,
+        "dot_score": 37.44,
+        "confidence": 77.59
       }
     }
   },
@@ -7449,14 +7718,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 48.8,
+      "batting": 47.68,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 42.14,
-        "boundary_score": 55.71,
-        "confidence": 49.44
+        "strike_rate_score": 44.62,
+        "average_score": 45.16,
+        "boundary_score": 55.38,
+        "confidence": 75.85
       },
       "bowling": {}
     }
@@ -7492,15 +7762,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 52.55
+      "bowling": 56.77
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 87.5,
-        "economy_score": 34.21,
-        "dot_score": 39.47,
-        "confidence": 38.84
+        "wicket_score": 83.41,
+        "economy_score": 42.65,
+        "dot_score": 39.81,
+        "confidence": 64.09
       }
     }
   },
@@ -7530,14 +7800,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 56.43,
+      "batting": 53.04,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 82.86,
-        "boundary_score": 78.57,
-        "confidence": 20.64
+        "strike_rate_score": 80.65,
+        "average_score": 8.6,
+        "boundary_score": 75.27,
+        "confidence": 38.22
       },
       "bowling": {}
     }
@@ -7567,14 +7838,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 70.06,
+      "batting": 75.6,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 89.29,
-        "boundary_score": 92.86,
-        "confidence": 49.28
+        "strike_rate_score": 86.02,
+        "average_score": 75.81,
+        "boundary_score": 90.32,
+        "confidence": 75.69
       },
       "bowling": {}
     }
@@ -7604,14 +7876,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 49.43,
+      "batting": 59.98,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 50.71,
-        "boundary_score": 46.43,
-        "confidence": 56.71
+        "strike_rate_score": 51.61,
+        "average_score": 89.78,
+        "boundary_score": 46.77,
+        "confidence": 82.52
       },
       "bowling": {}
     }
@@ -7644,15 +7917,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 44.86
+      "bowling": 42.18
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 66.45,
-        "economy_score": 1.32,
-        "dot_score": 42.76,
-        "confidence": 35.85
+        "wicket_score": 65.4,
+        "economy_score": 2.84,
+        "dot_score": 43.13,
+        "confidence": 60.35
       }
     }
   },
@@ -7685,15 +7958,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 44.07
+      "bowling": 40.04
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 40.79,
-        "economy_score": 2.63,
-        "dot_score": 47.37,
-        "confidence": 25.62
+        "wicket_score": 42.18,
+        "economy_score": 5.69,
+        "dot_score": 47.39,
+        "confidence": 46.03
       }
     }
   },
@@ -7724,16 +7997,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 40.85
+      "batting": 39.82,
+      "bowling": 34.87
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 24.19,
+        "average_score": 16.67,
+        "boundary_score": 12.37,
+        "confidence": 33.47
+      },
       "bowling": {
-        "wicket_score": 22.37,
-        "economy_score": 3.29,
-        "dot_score": 0.66,
-        "confidence": 23.11
+        "wicket_score": 25.59,
+        "economy_score": 6.16,
+        "dot_score": 0.95,
+        "confidence": 42.16
       }
     }
   },
@@ -7765,11 +8043,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 45.85
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 18.01,
+        "economy_score": 35.07,
+        "dot_score": 79.62,
+        "confidence": 26.04
+      }
     }
   },
   "03806cf8": {
@@ -7800,15 +8083,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 56.87
+      "bowling": 62.85
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 93.42,
-        "economy_score": 31.58,
-        "dot_score": 91.45,
-        "confidence": 37.57
+        "wicket_score": 91.0,
+        "economy_score": 39.34,
+        "dot_score": 92.42,
+        "confidence": 62.53
       }
     }
   },
@@ -7842,20 +8125,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 63.37,
-      "bowling": 51.62
+      "batting": 68.01,
+      "bowling": 55.63
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 81.43,
-        "boundary_score": 87.86,
-        "confidence": 39.32
+        "strike_rate_score": 79.57,
+        "average_score": 69.89,
+        "boundary_score": 85.48,
+        "confidence": 64.68
       },
       "bowling": {
-        "wicket_score": 98.03,
-        "economy_score": 35.53,
-        "dot_score": 23.03,
-        "confidence": 20.16
+        "wicket_score": 96.68,
+        "economy_score": 44.55,
+        "dot_score": 24.64,
+        "confidence": 37.45
       }
     }
   },
@@ -7887,15 +8171,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 42.24
+      "bowling": 37.74
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 33.55,
-        "economy_score": 6.58,
-        "dot_score": 54.61,
-        "confidence": 33.69
+        "wicket_score": 35.55,
+        "economy_score": 10.9,
+        "dot_score": 55.45,
+        "confidence": 57.51
       }
     }
   },
@@ -7925,14 +8209,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 64.22,
+      "batting": 71.18,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 95.0,
-        "boundary_score": 92.14,
-        "confidence": 32.43
+        "strike_rate_score": 93.55,
+        "average_score": 77.42,
+        "boundary_score": 89.78,
+        "confidence": 55.81
       },
       "bowling": {}
     }
@@ -7965,11 +8250,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 48.99
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 75.36,
+        "economy_score": 3.32,
+        "dot_score": 68.25,
+        "confidence": 22.31
+      }
     }
   },
   "7dcb9bc9": {
@@ -7998,14 +8288,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 55.86,
+      "batting": 53.27,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 80.71,
-        "boundary_score": 81.43,
-        "confidence": 18.91
+        "strike_rate_score": 79.03,
+        "average_score": 13.44,
+        "boundary_score": 78.49,
+        "confidence": 35.38
       },
       "bowling": {}
     }
@@ -8037,11 +8328,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 48.03
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 60.19,
+        "economy_score": 13.74,
+        "dot_score": 68.72,
+        "confidence": 27.75
+      }
     }
   },
   "2cdce1be": {
@@ -8072,11 +8368,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 47.03
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 41.71,
+        "economy_score": 43.13,
+        "dot_score": 29.86,
+        "confidence": 31.21
+      }
     }
   },
   "dfc4d8b5": {
@@ -8107,11 +8408,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 53.97
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 82.94,
+        "economy_score": 45.02,
+        "dot_score": 72.99,
+        "confidence": 24.36
+      }
     }
   },
   "a97c8ec2": {
@@ -8141,15 +8447,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 52.01
+      "bowling": 55.8
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 89.47,
-        "economy_score": 37.5,
-        "dot_score": 32.89,
-        "confidence": 27.33
+        "wicket_score": 85.31,
+        "economy_score": 46.45,
+        "dot_score": 33.18,
+        "confidence": 48.57
       }
     }
   },
@@ -8179,14 +8485,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 57.48,
+      "batting": 62.46,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 67.86,
-        "boundary_score": 72.86,
-        "confidence": 37.65
+        "strike_rate_score": 67.74,
+        "average_score": 73.12,
+        "boundary_score": 70.43,
+        "confidence": 62.62
       },
       "bowling": {}
     }
@@ -8217,11 +8524,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 52.93
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 86.73,
+        "economy_score": 15.64,
+        "dot_score": 89.1,
+        "confidence": 33.91
+      }
     }
   },
   "6a26221c": {
@@ -8251,14 +8563,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 47.89,
+      "batting": 52.04,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 50.0,
-        "boundary_score": 36.43,
-        "confidence": 38.96
+        "strike_rate_score": 51.08,
+        "average_score": 66.67,
+        "boundary_score": 38.17,
+        "confidence": 64.24
       },
       "bowling": {}
     }
@@ -8290,11 +8603,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 49.58
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 67.3,
+        "economy_score": 40.28,
+        "dot_score": 13.74,
+        "confidence": 27.2
+      }
     }
   },
   "f1f99156": {
@@ -8324,14 +8642,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 61.12,
+      "batting": 67.18,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 100.0,
-        "boundary_score": 96.43,
-        "confidence": 22.89
+        "strike_rate_score": 98.92,
+        "average_score": 75.27,
+        "boundary_score": 95.16,
+        "confidence": 41.82
       },
       "bowling": {}
     }
@@ -8361,14 +8680,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 53.27,
+      "batting": 60.83,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 62.86,
-        "boundary_score": 61.43,
-        "confidence": 26.6
+        "strike_rate_score": 62.9,
+        "average_score": 97.31,
+        "boundary_score": 60.75,
+        "confidence": 47.49
       },
       "bowling": {}
     }
@@ -8398,14 +8718,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 57.29,
+      "batting": 65.93,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 72.14,
-        "boundary_score": 62.14,
-        "confidence": 40.17
+        "strike_rate_score": 72.04,
+        "average_score": 86.56,
+        "boundary_score": 61.29,
+        "confidence": 65.7
       },
       "bowling": {}
     }
@@ -8437,11 +8758,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 52.04,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 68.82,
+        "average_score": 23.12,
+        "boundary_score": 80.11,
+        "confidence": 27.75
+      },
       "bowling": {}
     }
   },
@@ -8470,14 +8796,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 51.87,
+      "batting": 51.75,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 65.71,
-        "boundary_score": 42.86,
-        "confidence": 28.42
+        "strike_rate_score": 65.05,
+        "average_score": 40.86,
+        "boundary_score": 43.55,
+        "confidence": 50.18
       },
       "bowling": {}
     }
@@ -8510,11 +8837,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 40.23
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 5.21,
+        "economy_score": 6.64,
+        "dot_score": 69.67,
+        "confidence": 28.29
+      }
     }
   },
   "c33d8116": {
@@ -8543,15 +8875,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 54.42
+      "bowling": 58.92
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 90.13,
-        "economy_score": 38.16,
-        "dot_score": 89.47,
-        "confidence": 23.02
+        "wicket_score": 86.26,
+        "economy_score": 46.92,
+        "dot_score": 91.0,
+        "confidence": 42.02
       }
     }
   },
@@ -8584,11 +8916,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 43.25
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 51.66,
+        "economy_score": 0.0,
+        "dot_score": 5.21,
+        "confidence": 25.98
+      }
     }
   },
   "765a4731": {
@@ -8617,11 +8954,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 49.69
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 71.09,
+        "economy_score": 9.95,
+        "dot_score": 87.2,
+        "confidence": 33.19
+      }
     }
   },
   "800d2d97": {
@@ -8650,14 +8992,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 59.79,
+      "batting": 58.4,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 88.57,
-        "boundary_score": 89.29,
-        "confidence": 25.2
+        "strike_rate_score": 84.95,
+        "average_score": 29.03,
+        "boundary_score": 86.56,
+        "confidence": 45.39
       },
       "bowling": {}
     }
@@ -8689,15 +9032,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 48.17
+      "bowling": 47.91
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 78.95,
-        "economy_score": 5.26,
-        "dot_score": 50.66,
-        "confidence": 29.56
+        "wicket_score": 76.78,
+        "economy_score": 9.0,
+        "dot_score": 52.13,
+        "confidence": 51.81
       }
     }
   },
@@ -8727,11 +9070,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 54.43,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 74.73,
+        "average_score": 38.17,
+        "boundary_score": 81.72,
+        "confidence": 29.24
+      },
       "bowling": {}
     }
   },
@@ -8760,14 +9108,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 62.96,
+      "batting": 75.36,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 83.57,
-        "boundary_score": 65.71,
-        "confidence": 49.05
+        "strike_rate_score": 81.18,
+        "average_score": 100.0,
+        "boundary_score": 65.05,
+        "confidence": 75.46
       },
       "bowling": {}
     }
@@ -8799,15 +9148,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 43.53
+      "bowling": 41.71
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 21.71,
-        "economy_score": 45.39,
-        "dot_score": 6.58,
-        "confidence": 29.62
+        "wicket_score": 25.12,
+        "economy_score": 53.08,
+        "dot_score": 9.95,
+        "confidence": 51.89
       }
     }
   },
@@ -8837,14 +9186,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 58.17,
+      "batting": 64.56,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 93.57,
-        "boundary_score": 86.43,
-        "confidence": 20.07
+        "strike_rate_score": 91.4,
+        "average_score": 88.17,
+        "boundary_score": 84.41,
+        "confidence": 37.29
       },
       "bowling": {}
     }
@@ -8876,15 +9226,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 44.76
+      "bowling": 42.01
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 48.03,
-        "economy_score": 7.89,
-        "dot_score": 50.0,
-        "confidence": 29.7
+        "wicket_score": 48.82,
+        "economy_score": 12.32,
+        "dot_score": 51.66,
+        "confidence": 52.01
       }
     }
   },
@@ -8916,15 +9266,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.21
+      "bowling": 43.16
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 13.16,
-        "economy_score": 55.26,
-        "dot_score": 10.53,
-        "confidence": 23.36
+        "wicket_score": 16.59,
+        "economy_score": 60.66,
+        "dot_score": 14.69,
+        "confidence": 42.54
       }
     }
   },
@@ -8954,15 +9304,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 51.15
+      "bowling": 52.88
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 94.74,
-        "economy_score": 8.55,
-        "dot_score": 68.42,
-        "confidence": 22.99
+        "wicket_score": 91.94,
+        "economy_score": 12.8,
+        "dot_score": 69.19,
+        "confidence": 41.97
       }
     }
   },
@@ -8992,11 +9342,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 51.93
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 100.0,
+        "economy_score": 24.17,
+        "dot_score": 9.0,
+        "confidence": 32.12
+      }
     }
   },
   "85b3fab2": {
@@ -9025,14 +9380,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 55.98,
+      "batting": 63.16,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 87.86,
-        "boundary_score": 58.57,
-        "confidence": 22.86
+        "strike_rate_score": 84.41,
+        "average_score": 91.94,
+        "boundary_score": 58.6,
+        "confidence": 41.77
       },
       "bowling": {}
     }
@@ -9064,15 +9420,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 52.32
+      "bowling": 56.66
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 98.68,
-        "economy_score": 28.95,
-        "dot_score": 41.45,
-        "confidence": 24.78
+        "wicket_score": 97.16,
+        "economy_score": 37.44,
+        "dot_score": 41.23,
+        "confidence": 44.75
       }
     }
   },
@@ -9103,11 +9459,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 54.58,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 86.56,
+        "average_score": 30.65,
+        "boundary_score": 88.71,
+        "confidence": 22.64
+      },
       "bowling": {}
     }
   },
@@ -9137,15 +9498,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.53
+      "bowling": 43.13
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 71.05,
-        "economy_score": 0.0,
-        "dot_score": 28.95,
-        "confidence": 28.28
+        "wicket_score": 69.67,
+        "economy_score": 1.42,
+        "dot_score": 28.91,
+        "confidence": 49.97
       }
     }
   },
@@ -9176,20 +9537,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 57.26,
-      "bowling": 43.83
+      "batting": 63.92,
+      "bowling": 39.55
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 86.43,
-        "boundary_score": 71.43,
-        "confidence": 23.85
+        "strike_rate_score": 83.33,
+        "average_score": 88.71,
+        "boundary_score": 69.35,
+        "confidence": 43.31
       },
       "bowling": {
-        "wicket_score": 20.39,
-        "economy_score": 9.87,
-        "dot_score": 38.82,
-        "confidence": 20.48
+        "wicket_score": 24.17,
+        "economy_score": 14.22,
+        "dot_score": 39.34,
+        "confidence": 37.97
       }
     }
   },
@@ -9219,14 +9581,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 53.21,
+      "batting": 51.84,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 64.29,
-        "boundary_score": 68.57,
-        "confidence": 20.07
+        "strike_rate_score": 63.98,
+        "average_score": 31.72,
+        "boundary_score": 67.2,
+        "confidence": 37.29
       },
       "bowling": {}
     }
@@ -9259,11 +9622,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 45.87
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 55.92,
+        "economy_score": 0.47,
+        "dot_score": 62.09,
+        "confidence": 26.96
+      }
     }
   },
   "4b31f3a3": {
@@ -9293,11 +9661,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 47.12
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 84.36,
+        "economy_score": 1.9,
+        "dot_score": 16.11,
+        "confidence": 32.52
+      }
     }
   },
   "ad3b6e95": {
@@ -9325,14 +9698,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 54.2,
+      "batting": 54.45,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 72.86,
-        "boundary_score": 70.71,
-        "confidence": 19.07
+        "strike_rate_score": 72.58,
+        "average_score": 41.4,
+        "boundary_score": 68.82,
+        "confidence": 35.65
       },
       "bowling": {}
     }
@@ -9362,14 +9736,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 59.98,
+      "batting": 64.94,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 90.0,
-        "boundary_score": 83.57,
-        "confidence": 26.66
+        "strike_rate_score": 87.1,
+        "average_score": 72.04,
+        "boundary_score": 81.18,
+        "confidence": 47.58
       },
       "bowling": {}
     }
@@ -9401,15 +9776,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 39.43
+      "bowling": 33.94
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 3.29,
-        "economy_score": 19.08,
-        "dot_score": 13.16,
-        "confidence": 27.5
+        "wicket_score": 6.64,
+        "economy_score": 28.91,
+        "dot_score": 17.06,
+        "confidence": 48.83
       }
     }
   },
@@ -9441,15 +9816,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 54.76
+      "bowling": 58.57
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 58.55,
-        "economy_score": 71.71,
-        "dot_score": 83.55,
-        "confidence": 25.29
+        "wicket_score": 58.77,
+        "economy_score": 73.93,
+        "dot_score": 85.31,
+        "confidence": 45.53
       }
     }
   },
@@ -9481,15 +9856,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 45.83
+      "bowling": 43.48
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 67.11,
-        "economy_score": 0.66,
-        "dot_score": 3.95,
-        "confidence": 18.84
+        "wicket_score": 65.88,
+        "economy_score": 2.37,
+        "dot_score": 6.16,
+        "confidence": 35.27
       }
     }
   },
@@ -9520,15 +9895,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 53.66
+      "bowling": 58.28
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 84.21,
-        "economy_score": 52.63,
-        "dot_score": 27.63,
-        "confidence": 35.67
+        "wicket_score": 80.57,
+        "economy_score": 58.29,
+        "dot_score": 27.96,
+        "confidence": 60.11
       }
     }
   },
@@ -9558,11 +9933,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 52.15
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 94.79,
+        "economy_score": 21.8,
+        "dot_score": 42.18,
+        "confidence": 27.87
+      }
     }
   },
   "3d284ca3": {
@@ -9592,14 +9972,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 62.28,
+      "batting": 69.26,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 99.29,
-        "boundary_score": 98.57,
-        "confidence": 25.05
+        "strike_rate_score": 98.39,
+        "average_score": 79.57,
+        "boundary_score": 97.85,
+        "confidence": 45.16
       },
       "bowling": {}
     }
@@ -9631,11 +10012,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 49.07
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 95.73,
+        "economy_score": 4.74,
+        "dot_score": 9.48,
+        "confidence": 25.86
+      }
     }
   },
   "aad0c365": {
@@ -9663,16 +10049,22 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 53.84,
-      "bowling": 0
+      "batting": 56.42,
+      "bowling": 40.72
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 74.29,
-        "boundary_score": 62.86,
-        "confidence": 19.46
+        "strike_rate_score": 73.66,
+        "average_score": 61.29,
+        "boundary_score": 62.37,
+        "confidence": 36.29
       },
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 21.8,
+        "economy_score": 0.95,
+        "dot_score": 6.64,
+        "confidence": 23.92
+      }
     }
   },
   "3fb19989": {
@@ -9703,15 +10095,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 54.93
+      "bowling": 60.5
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 96.05,
-        "economy_score": 23.03,
-        "dot_score": 76.32,
-        "confidence": 38.2
+        "wicket_score": 93.84,
+        "economy_score": 31.75,
+        "dot_score": 77.73,
+        "confidence": 63.3
       }
     }
   },
@@ -9741,11 +10133,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 51.18
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 85.78,
+        "economy_score": 8.53,
+        "dot_score": 83.41,
+        "confidence": 26.16
+      }
     }
   },
   "8f6dd463": {
@@ -9775,11 +10172,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 42.99
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 29.38,
+        "economy_score": 9.48,
+        "dot_score": 36.97,
+        "confidence": 25.55
+      }
     }
   },
   "fffa744b": {
@@ -9807,11 +10209,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 58.88,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 93.01,
+        "average_score": 48.39,
+        "boundary_score": 91.4,
+        "confidence": 30.29
+      },
       "bowling": {}
     }
   },
@@ -9840,14 +10247,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 54.66,
+      "batting": 59.64,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 75.0,
-        "boundary_score": 66.43,
-        "confidence": 21.59
+        "strike_rate_score": 74.19,
+        "average_score": 80.11,
+        "boundary_score": 65.59,
+        "confidence": 39.75
       },
       "bowling": {}
     }
@@ -9878,11 +10286,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 58.79,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 95.7,
+        "average_score": 65.05,
+        "boundary_score": 94.09,
+        "confidence": 24.3
+      },
       "bowling": {}
     }
   },
@@ -9912,11 +10325,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 57.72,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 90.86,
+        "average_score": 48.92,
+        "boundary_score": 91.94,
+        "confidence": 27.08
+      },
       "bowling": {}
     }
   },
@@ -9947,11 +10365,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 51.35
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 92.89,
+        "economy_score": 5.21,
+        "dot_score": 67.3,
+        "confidence": 33.97
+      }
     }
   },
   "e66732f8": {
@@ -9979,11 +10402,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 64.15,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 95.16,
+        "average_score": 82.26,
+        "boundary_score": 97.31,
+        "confidence": 33.91
+      },
       "bowling": {}
     }
   },
@@ -10013,15 +10441,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 42.05
+      "bowling": 36.97
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 7.24,
-        "economy_score": 15.13,
-        "dot_score": 3.29,
-        "confidence": 19.68
+        "wicket_score": 10.43,
+        "economy_score": 22.27,
+        "dot_score": 5.69,
+        "confidence": 36.66
       }
     }
   },
@@ -10051,11 +10479,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 42.98
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 28.44,
+        "economy_score": 18.01,
+        "dot_score": 50.24,
+        "confidence": 31.27
+      }
     }
   },
   "b5797845": {
@@ -10083,11 +10516,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 62.44,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 99.46,
+        "average_score": 62.37,
+        "boundary_score": 99.46,
+        "confidence": 32.46
+      },
       "bowling": {}
     }
   },
@@ -10117,11 +10555,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 52.74
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 99.05,
+        "economy_score": 17.06,
+        "dot_score": 45.5,
+        "confidence": 33.3
+      }
     }
   },
   "989889ff": {
@@ -10150,11 +10593,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 60.42,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 97.31,
+        "average_score": 90.86,
+        "boundary_score": 96.77,
+        "confidence": 23.02
+      },
       "bowling": {}
     }
   },
@@ -10183,11 +10631,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 65.51,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 100.0,
+        "average_score": 98.92,
+        "boundary_score": 100.0,
+        "confidence": 31.21
+      },
       "bowling": {}
     }
   },
@@ -10216,11 +10669,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 59.85,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 91.94,
+        "average_score": 98.39,
+        "boundary_score": 94.62,
+        "confidence": 22.18
+      },
       "bowling": {}
     }
   },
@@ -10250,14 +10708,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 31.47,
+      "batting": 28.06,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 0.71,
-        "boundary_score": 7.14,
-        "confidence": 39.66
+        "strike_rate_score": 3.23,
+        "average_score": 40.32,
+        "boundary_score": 12.9,
+        "confidence": 65.09
       },
       "bowling": {}
     }
@@ -10289,16 +10748,22 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 39.37,
-      "bowling": 0
+      "batting": 38.36,
+      "bowling": 40.94
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 19.29,
-        "boundary_score": 20.0,
-        "confidence": 34.95
+        "strike_rate_score": 23.12,
+        "average_score": 46.77,
+        "boundary_score": 23.66,
+        "confidence": 59.17
       },
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 0.95,
+        "economy_score": 24.64,
+        "dot_score": 4.74,
+        "confidence": 23.22
+      }
     }
   },
   "b1451597": {
@@ -10327,12 +10792,22 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 0
+      "batting": 40.02,
+      "bowling": 49.7
     },
     "power_details": {
-      "batting": {},
-      "bowling": {}
+      "batting": {
+        "strike_rate_score": 10.75,
+        "average_score": 5.38,
+        "boundary_score": 17.74,
+        "confidence": 25.3
+      },
+      "bowling": {
+        "wicket_score": 53.08,
+        "economy_score": 44.08,
+        "dot_score": 47.87,
+        "confidence": 23.15
+      }
     }
   },
   "fa463154": {
@@ -10362,15 +10837,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 41.57
+      "bowling": 37.14
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 11.84,
-        "economy_score": 21.71,
-        "dot_score": 26.32,
-        "confidence": 26.92
+        "wicket_score": 15.17,
+        "economy_score": 30.81,
+        "dot_score": 27.01,
+        "confidence": 47.97
       }
     }
   },
@@ -10403,15 +10878,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 47.76
+      "bowling": 45.64
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 0.66,
-        "economy_score": 92.11,
-        "dot_score": 34.21,
-        "confidence": 36.97
+        "wicket_score": 1.9,
+        "economy_score": 92.42,
+        "dot_score": 34.12,
+        "confidence": 61.77
       }
     }
   },
@@ -10441,14 +10916,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 28.99,
+      "batting": 30.85,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 5.71,
-        "boundary_score": 17.14,
-        "confidence": 52.9
+        "strike_rate_score": 9.68,
+        "average_score": 55.91,
+        "boundary_score": 20.97,
+        "confidence": 79.16
       },
       "bowling": {}
     }
@@ -10479,20 +10955,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 21.23,
-      "bowling": 44.9
+      "batting": 25.71,
+      "bowling": 43.32
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 1.43,
-        "boundary_score": 0.71,
-        "confidence": 58.89
+        "strike_rate_score": 4.84,
+        "average_score": 58.6,
+        "boundary_score": 5.91,
+        "confidence": 84.3
       },
       "bowling": {
-        "wicket_score": 12.5,
-        "economy_score": 64.47,
-        "dot_score": 45.39,
-        "confidence": 50.36
+        "wicket_score": 16.11,
+        "economy_score": 68.25,
+        "dot_score": 45.02,
+        "confidence": 76.76
       }
     }
   },
@@ -10523,14 +11000,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 44.61,
+      "batting": 43.85,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 31.43,
-        "boundary_score": 26.43,
-        "confidence": 26.21
+        "strike_rate_score": 34.41,
+        "average_score": 46.24,
+        "boundary_score": 29.03,
+        "confidence": 46.92
       },
       "bowling": {}
     }
@@ -10561,11 +11039,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 47.08,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 32.26,
+        "average_score": 55.38,
+        "boundary_score": 22.04,
+        "confidence": 22.7
+      },
       "bowling": {}
     }
   },
@@ -10594,14 +11077,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 53.31,
+      "batting": 58.78,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 54.29,
-        "boundary_score": 73.57,
-        "confidence": 27.56
+        "strike_rate_score": 55.91,
+        "average_score": 86.02,
+        "boundary_score": 70.97,
+        "confidence": 48.91
       },
       "bowling": {}
     }
@@ -10632,14 +11116,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 35.81,
+      "batting": 45.19,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 17.86,
-        "boundary_score": 23.57,
-        "confidence": 47.52
+        "strike_rate_score": 22.04,
+        "average_score": 90.32,
+        "boundary_score": 26.88,
+        "confidence": 73.9
       },
       "bowling": {}
     }
@@ -10669,14 +11154,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 35.02,
+      "batting": 38.34,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 10.71,
-        "boundary_score": 11.43,
-        "confidence": 38.42
+        "strike_rate_score": 15.59,
+        "average_score": 68.82,
+        "boundary_score": 16.13,
+        "confidence": 63.58
       },
       "bowling": {}
     }
@@ -10709,15 +11195,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 56.81
+      "bowling": 59.85
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 24.34,
-        "economy_score": 98.68,
-        "dot_score": 78.29,
-        "confidence": 45.77
+        "wicket_score": 27.49,
+        "economy_score": 98.58,
+        "dot_score": 79.15,
+        "confidence": 72.06
       }
     }
   },
@@ -10747,12 +11233,22 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 0
+      "batting": 50.18,
+      "bowling": 41.71
     },
     "power_details": {
-      "batting": {},
-      "bowling": {}
+      "batting": {
+        "strike_rate_score": 52.69,
+        "average_score": 43.55,
+        "boundary_score": 56.99,
+        "confidence": 22.51
+      },
+      "bowling": {
+        "wicket_score": 19.91,
+        "economy_score": 19.43,
+        "dot_score": 8.53,
+        "confidence": 25.92
+      }
     }
   },
   "6b71e6cf": {
@@ -10782,14 +11278,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 36.09,
+      "batting": 34.53,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 14.29,
-        "boundary_score": 22.14,
-        "confidence": 42.7
+        "strike_rate_score": 19.35,
+        "average_score": 42.47,
+        "boundary_score": 25.27,
+        "confidence": 68.65
       },
       "bowling": {}
     }
@@ -10821,15 +11318,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 50.98
+      "bowling": 49.89
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 1.97,
-        "economy_score": 84.87,
-        "dot_score": 92.76,
-        "confidence": 29.9
+        "wicket_score": 2.84,
+        "economy_score": 86.26,
+        "dot_score": 93.36,
+        "confidence": 52.29
       }
     }
   },
@@ -10861,15 +11358,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 52.91
+      "bowling": 54.76
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 38.82,
-        "economy_score": 60.53,
-        "dot_score": 99.34,
-        "confidence": 30.32
+        "wicket_score": 40.28,
+        "economy_score": 65.4,
+        "dot_score": 98.1,
+        "confidence": 52.88
       }
     }
   },
@@ -10899,15 +11396,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 57.24
+      "bowling": 62.43
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 54.61,
-        "economy_score": 88.82,
-        "dot_score": 58.55,
-        "confidence": 37.97
+        "wicket_score": 55.45,
+        "economy_score": 90.05,
+        "dot_score": 58.29,
+        "confidence": 63.03
       }
     }
   },
@@ -10937,15 +11434,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 49.46
+      "bowling": 50.54
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 28.29,
-        "economy_score": 79.61,
-        "dot_score": 28.29,
-        "confidence": 45.45
+        "wicket_score": 31.28,
+        "economy_score": 81.04,
+        "dot_score": 28.44,
+        "confidence": 71.71
       }
     }
   },
@@ -10975,14 +11472,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 71.55,
+      "batting": 71.73,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 92.14,
-        "boundary_score": 93.57,
-        "confidence": 50.44
+        "strike_rate_score": 89.25,
+        "average_score": 51.61,
+        "boundary_score": 90.86,
+        "confidence": 76.83
       },
       "bowling": {}
     }
@@ -11014,11 +11512,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 37.11,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 5.38,
+        "average_score": 23.66,
+        "boundary_score": 2.15,
+        "confidence": 32.41
+      },
       "bowling": {}
     }
   },
@@ -11049,15 +11552,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 50.74
+      "bowling": 51.1
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 9.87,
-        "economy_score": 97.37,
-        "dot_score": 49.34,
-        "confidence": 26.71
+        "wicket_score": 12.8,
+        "economy_score": 97.16,
+        "dot_score": 51.18,
+        "confidence": 47.66
       }
     }
   },
@@ -11087,11 +11590,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 61.69
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 94.31,
+        "economy_score": 88.63,
+        "dot_score": 75.36,
+        "confidence": 29.82
+      }
     }
   },
   "ee7d0c82": {
@@ -11120,11 +11628,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 52.61
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 14.22,
+        "economy_score": 99.05,
+        "dot_score": 100.0,
+        "confidence": 23.73
+      }
     }
   },
   "f233bbb4": {
@@ -11152,14 +11665,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 55.64,
+      "batting": 56.57,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 71.43,
-        "boundary_score": 91.43,
-        "confidence": 19.17
+        "strike_rate_score": 71.51,
+        "average_score": 49.46,
+        "boundary_score": 88.71,
+        "confidence": 35.81
       },
       "bowling": {}
     }
@@ -11192,14 +11706,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 40.61,
+      "batting": 34.42,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 6.43,
-        "boundary_score": 1.43,
-        "confidence": 20.61
+        "strike_rate_score": 11.29,
+        "average_score": 7.53,
+        "boundary_score": 6.45,
+        "confidence": 38.17
       },
       "bowling": {}
     }
@@ -11232,14 +11747,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 41.35,
+      "batting": 39.36,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 21.43,
-        "boundary_score": 15.71,
-        "confidence": 28.02
+        "strike_rate_score": 25.27,
+        "average_score": 39.78,
+        "boundary_score": 19.89,
+        "confidence": 49.59
       },
       "bowling": {}
     }
@@ -11270,14 +11786,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 59.13,
+      "batting": 57.89,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 60.0,
-        "boundary_score": 85.71,
-        "confidence": 45.01
+        "strike_rate_score": 60.22,
+        "average_score": 47.31,
+        "boundary_score": 83.87,
+        "confidence": 71.23
       },
       "bowling": {}
     }
@@ -11309,14 +11826,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 38.14,
+      "batting": 33.36,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 8.57,
-        "boundary_score": 7.86,
-        "confidence": 28.42
+        "strike_rate_score": 13.44,
+        "average_score": 24.73,
+        "boundary_score": 13.44,
+        "confidence": 50.18
       },
       "bowling": {}
     }
@@ -11347,20 +11865,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 45.74,
-      "bowling": 49.6
+      "batting": 51.1,
+      "bowling": 49.18
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 36.43,
-        "boundary_score": 29.29,
-        "confidence": 25.92
+        "strike_rate_score": 39.25,
+        "average_score": 87.63,
+        "boundary_score": 32.26,
+        "confidence": 46.47
       },
       "bowling": {
-        "wicket_score": 14.47,
-        "economy_score": 74.34,
-        "dot_score": 61.84,
-        "confidence": 19.04
+        "wicket_score": 17.54,
+        "economy_score": 76.78,
+        "dot_score": 60.66,
+        "confidence": 35.6
       }
     }
   },
@@ -11394,15 +11913,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 61.36
+      "bowling": 67.44
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 69.74,
-        "economy_score": 65.79,
-        "dot_score": 90.13,
-        "confidence": 51.09
+        "wicket_score": 68.72,
+        "economy_score": 69.67,
+        "dot_score": 91.47,
+        "confidence": 77.46
       }
     }
   },
@@ -11433,15 +11952,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 58.13
+      "bowling": 62.49
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 49.34,
-        "economy_score": 86.84,
-        "dot_score": 53.95,
-        "confidence": 53.25
+        "wicket_score": 49.76,
+        "economy_score": 87.68,
+        "dot_score": 54.98,
+        "confidence": 79.49
       }
     }
   },
@@ -11472,14 +11991,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 38.29,
+      "batting": 39.73,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 20.71,
-        "boundary_score": 27.86,
-        "confidence": 44.32
+        "strike_rate_score": 24.73,
+        "average_score": 56.45,
+        "boundary_score": 30.65,
+        "confidence": 70.48
       },
       "bowling": {}
     }
@@ -11511,11 +12031,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 43.71
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 13.27,
+        "economy_score": 15.17,
+        "dot_score": 63.98,
+        "confidence": 22.18
+      }
     }
   },
   "93a17209": {
@@ -11545,11 +12070,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 53.15
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 90.52,
+        "economy_score": 35.55,
+        "dot_score": 50.71,
+        "confidence": 25.05
+      }
     }
   },
   "72861603": {
@@ -11578,14 +12108,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 39.68,
+      "batting": 38.8,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 2.86,
-        "boundary_score": 10.71,
-        "confidence": 23.45
+        "strike_rate_score": 6.45,
+        "average_score": 58.06,
+        "boundary_score": 15.59,
+        "confidence": 42.69
       },
       "bowling": {}
     }
@@ -11616,11 +12147,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 41.18
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 6.16,
+        "economy_score": 26.54,
+        "dot_score": 19.43,
+        "confidence": 26.16
+      }
     }
   },
   "0c2730df": {
@@ -11649,15 +12185,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 57.45
+      "bowling": 62.4
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 47.37,
-        "economy_score": 99.34,
-        "dot_score": 72.37,
-        "confidence": 32.16
+        "wicket_score": 47.87,
+        "economy_score": 99.53,
+        "dot_score": 73.46,
+        "confidence": 55.44
       }
     }
   },
@@ -11689,20 +12225,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 52.95,
-      "bowling": 53.95
+      "batting": 51.97,
+      "bowling": 57.76
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 67.14,
-        "boundary_score": 55.0,
-        "confidence": 24.03
+        "strike_rate_score": 67.2,
+        "average_score": 33.87,
+        "boundary_score": 53.76,
+        "confidence": 43.59
       },
       "bowling": {
-        "wicket_score": 60.53,
-        "economy_score": 50.66,
-        "dot_score": 67.11,
-        "confidence": 50.06
+        "wicket_score": 61.14,
+        "economy_score": 56.87,
+        "dot_score": 65.88,
+        "confidence": 76.46
       }
     }
   },
@@ -11732,14 +12269,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 37.59,
+      "batting": 36.05,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 2.14,
-        "boundary_score": 9.29,
-        "confidence": 27.59
+        "strike_rate_score": 5.91,
+        "average_score": 52.15,
+        "boundary_score": 14.52,
+        "confidence": 48.96
       },
       "bowling": {}
     }
@@ -11771,14 +12309,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 40.01,
+      "batting": 44.85,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 24.29,
-        "boundary_score": 19.29,
-        "confidence": 36.06
+        "strike_rate_score": 27.96,
+        "average_score": 76.34,
+        "boundary_score": 23.12,
+        "confidence": 60.61
       },
       "bowling": {}
     }
@@ -11808,11 +12347,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 45.16,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 27.42,
+        "average_score": 18.82,
+        "boundary_score": 54.84,
+        "confidence": 24.61
+      },
       "bowling": {}
     }
   },
@@ -11842,11 +12386,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 41.49,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 14.52,
+        "average_score": 12.37,
+        "boundary_score": 11.83,
+        "confidence": 23.22
+      },
       "bowling": {}
     }
   },
@@ -11878,15 +12427,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 55.03
+      "bowling": 59.72
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 69.08,
-        "economy_score": 55.92,
-        "dot_score": 55.26,
-        "confidence": 45.47
+        "wicket_score": 68.25,
+        "economy_score": 61.14,
+        "dot_score": 55.92,
+        "confidence": 71.73
       }
     }
   },
@@ -11915,14 +12464,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 32.06,
+      "batting": 39.86,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 11.43,
-        "boundary_score": 25.0,
-        "confidence": 54.12
+        "strike_rate_score": 16.13,
+        "average_score": 79.03,
+        "boundary_score": 27.96,
+        "confidence": 80.28
       },
       "bowling": {}
     }
@@ -11953,14 +12503,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 37.83,
+      "batting": 35.22,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 5.0,
-        "boundary_score": 25.71,
-        "confidence": 33.16
+        "strike_rate_score": 9.14,
+        "average_score": 45.7,
+        "boundary_score": 28.49,
+        "confidence": 56.79
       },
       "bowling": {}
     }
@@ -11992,11 +12543,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 59.6
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 92.42,
+        "economy_score": 95.26,
+        "dot_score": 84.83,
+        "confidence": 22.64
+      }
     }
   },
   "5d096f3d": {
@@ -12026,11 +12582,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 49.17
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 4.27,
+        "economy_score": 84.83,
+        "dot_score": 75.83,
+        "confidence": 29.94
+      }
     }
   },
   "91ffa6c6": {
@@ -12059,11 +12620,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 46.45,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 43.01,
+        "average_score": 20.43,
+        "boundary_score": 55.91,
+        "confidence": 31.73
+      },
       "bowling": {}
     }
   },
@@ -12094,14 +12660,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 49.19,
+      "batting": 54.37,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 45.71,
-        "boundary_score": 48.57,
-        "confidence": 25.71
+        "strike_rate_score": 47.31,
+        "average_score": 87.1,
+        "boundary_score": 48.39,
+        "confidence": 46.16
       },
       "bowling": {}
     }
@@ -12134,15 +12701,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 54.01
+      "bowling": 56.56
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 29.61,
-        "economy_score": 90.13,
-        "dot_score": 98.03,
-        "confidence": 22.89
+        "wicket_score": 32.7,
+        "economy_score": 91.0,
+        "dot_score": 97.16,
+        "confidence": 41.82
       }
     }
   },
@@ -12172,11 +12739,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 42.53,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 12.37,
+        "average_score": 63.98,
+        "boundary_score": 4.3,
+        "confidence": 31.44
+      },
       "bowling": {}
     }
   },
@@ -12207,15 +12779,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 52.33
+      "bowling": 55.0
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 64.47,
-        "economy_score": 61.18,
-        "dot_score": 59.87,
-        "confidence": 19.07
+        "wicket_score": 63.98,
+        "economy_score": 65.88,
+        "dot_score": 59.24,
+        "confidence": 35.65
       }
     }
   },
@@ -12245,11 +12817,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 44.01,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 17.74,
+        "average_score": 27.96,
+        "boundary_score": 61.83,
+        "confidence": 29.41
+      },
       "bowling": {}
     }
   },
@@ -12280,11 +12857,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 55.76
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 52.61,
+        "economy_score": 98.1,
+        "dot_score": 38.39,
+        "confidence": 30.87
+      }
     }
   },
   "aaa1b522": {
@@ -12314,14 +12896,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 41.81,
+      "batting": 36.9,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 7.86,
-        "boundary_score": 13.57,
-        "confidence": 20.55
+        "strike_rate_score": 12.9,
+        "average_score": 18.28,
+        "boundary_score": 18.28,
+        "confidence": 38.07
       },
       "bowling": {}
     }
@@ -12353,15 +12936,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 59.4
+      "bowling": 65.87
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 80.26,
-        "economy_score": 78.95,
-        "dot_score": 97.37,
-        "confidence": 28.34
+        "wicket_score": 77.73,
+        "economy_score": 80.57,
+        "dot_score": 96.68,
+        "confidence": 50.05
       }
     }
   },
@@ -12391,11 +12974,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 59.79
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 88.63,
+        "economy_score": 69.19,
+        "dot_score": 82.94,
+        "confidence": 32.63
+      }
     }
   },
   "5bb5a915": {
@@ -12426,15 +13014,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 59.5
+      "bowling": 63.76
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 50.66,
-        "economy_score": 75.66,
-        "dot_score": 96.05,
-        "confidence": 48.15
+        "wicket_score": 50.71,
+        "economy_score": 78.2,
+        "dot_score": 95.73,
+        "confidence": 74.55
       }
     }
   },
@@ -12465,14 +13053,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 42.85,
+      "batting": 40.42,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 15.71,
-        "boundary_score": 10.0,
-        "confidence": 19.56
+        "strike_rate_score": 20.43,
+        "average_score": 34.95,
+        "boundary_score": 15.05,
+        "confidence": 36.45
       },
       "bowling": {}
     }
@@ -12504,16 +13093,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 51.18
+      "batting": 39.5,
+      "bowling": 51.45
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 8.6,
+        "average_score": 14.52,
+        "boundary_score": 3.76,
+        "confidence": 25.86
+      },
       "bowling": {
-        "wicket_score": 9.21,
-        "economy_score": 96.05,
-        "dot_score": 63.82,
-        "confidence": 24.24
+        "wicket_score": 12.32,
+        "economy_score": 95.73,
+        "dot_score": 63.03,
+        "confidence": 43.92
       }
     }
   },
@@ -12544,11 +13138,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 37.92,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 2.15,
+        "average_score": 15.05,
+        "boundary_score": 4.84,
+        "confidence": 27.81
+      },
       "bowling": {}
     }
   },
@@ -12579,11 +13178,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 49.85,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 39.78,
+        "average_score": 78.49,
+        "boundary_score": 30.11,
+        "confidence": 27.69
+      },
       "bowling": {}
     }
   },
@@ -12615,11 +13219,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 41.19
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 7.11,
+        "economy_score": 20.38,
+        "dot_score": 29.38,
+        "confidence": 25.73
+      }
     }
   },
   "addfb70e": {
@@ -12648,11 +13257,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 54.59
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 54.5,
+        "economy_score": 64.45,
+        "dot_score": 90.52,
+        "confidence": 33.08
+      }
     }
   },
   "5afd4539": {
@@ -12682,14 +13296,15 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 41.47,
+      "batting": 35.05,
       "bowling": 0
     },
     "power_details": {
       "batting": {
-        "strike_rate_score": 4.29,
-        "boundary_score": 31.43,
-        "confidence": 24.48
+        "strike_rate_score": 8.06,
+        "average_score": 17.74,
+        "boundary_score": 34.41,
+        "confidence": 44.29
       },
       "bowling": {}
     }
@@ -12722,15 +13337,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 53.96
+      "bowling": 56.47
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 30.26,
-        "economy_score": 95.39,
-        "dot_score": 62.5,
-        "confidence": 31.01
+        "wicket_score": 33.18,
+        "economy_score": 94.79,
+        "dot_score": 61.14,
+        "confidence": 53.85
       }
     }
   },
@@ -12764,16 +13379,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 45.27
+      "batting": 47.71,
+      "bowling": 43.42
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 55.38,
+        "average_score": 10.22,
+        "boundary_score": 45.7,
+        "confidence": 22.7
+      },
       "bowling": {
-        "wicket_score": 37.5,
-        "economy_score": 26.32,
-        "dot_score": 25.66,
-        "confidence": 24.45
+        "wicket_score": 38.86,
+        "economy_score": 34.12,
+        "dot_score": 26.54,
+        "confidence": 44.24
       }
     }
   },
@@ -12803,15 +13423,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 59.45
+      "bowling": 67.15
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 96.71,
-        "economy_score": 93.42,
-        "dot_score": 98.68,
-        "confidence": 20.64
+        "wicket_score": 95.26,
+        "economy_score": 93.36,
+        "dot_score": 97.63,
+        "confidence": 38.22
       }
     }
   },
@@ -12842,11 +13462,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 44.41
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 9.48,
+        "economy_score": 41.71,
+        "dot_score": 45.97,
+        "confidence": 25.24
+      }
     }
   },
   "8291f939": {
@@ -12874,11 +13499,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 39.11,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 7.53,
+        "average_score": 9.14,
+        "boundary_score": 5.38,
+        "confidence": 25.67
+      },
       "bowling": {}
     }
   },
@@ -12909,11 +13539,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 40.0,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 2.69,
+        "average_score": 5.38,
+        "boundary_score": 9.14,
+        "confidence": 22.12
+      },
       "bowling": {}
     }
   },
@@ -12942,11 +13577,16 @@
     },
     "role": "Batter",
     "power": {
-      "batting": 0,
+      "batting": 43.87,
       "bowling": 0
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 4.3,
+        "average_score": 65.59,
+        "boundary_score": 2.69,
+        "confidence": 22.18
+      },
       "bowling": {}
     }
   },
@@ -12976,11 +13616,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 52.25
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 37.91,
+        "economy_score": 75.83,
+        "dot_score": 81.99,
+        "confidence": 23.22
+      }
     }
   },
   "557153ca": {
@@ -13009,15 +13654,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 52.9
+      "bowling": 56.79
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 88.16,
-        "economy_score": 63.16,
-        "dot_score": 17.76,
-        "confidence": 20.61
+        "wicket_score": 83.89,
+        "economy_score": 67.3,
+        "dot_score": 20.85,
+        "confidence": 38.17
       }
     }
   },
@@ -13048,11 +13693,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 56.66
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 67.77,
+        "economy_score": 82.46,
+        "dot_score": 49.76,
+        "confidence": 31.78
+      }
     }
   },
   "1a0c3177": {
@@ -13081,15 +13731,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 53.58
+      "bowling": 57.52
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 74.34,
-        "economy_score": 47.37,
-        "dot_score": 75.66,
-        "confidence": 25.95
+        "wicket_score": 72.99,
+        "economy_score": 54.5,
+        "dot_score": 76.78,
+        "confidence": 46.52
       }
     }
   },
@@ -13119,16 +13769,21 @@
     },
     "role": "All-rounder",
     "power": {
-      "batting": 0,
-      "bowling": 54.36
+      "batting": 45.54,
+      "bowling": 58.38
     },
     "power_details": {
-      "batting": {},
+      "batting": {
+        "strike_rate_score": 35.48,
+        "average_score": 13.98,
+        "boundary_score": 40.32,
+        "confidence": 22.31
+      },
       "bowling": {
-        "wicket_score": 78.29,
-        "economy_score": 70.39,
-        "dot_score": 64.47,
-        "confidence": 19.49
+        "wicket_score": 76.3,
+        "economy_score": 72.99,
+        "dot_score": 63.51,
+        "confidence": 36.34
       }
     }
   },
@@ -13158,11 +13813,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 59.35
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 87.68,
+        "economy_score": 76.3,
+        "dot_score": 99.05,
+        "confidence": 26.84
+      }
     }
   },
   "e0407c01": {
@@ -13192,11 +13852,16 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 0
+      "bowling": 51.41
     },
     "power_details": {
       "batting": {},
-      "bowling": {}
+      "bowling": {
+        "wicket_score": 18.96,
+        "economy_score": 77.73,
+        "dot_score": 98.58,
+        "confidence": 32.07
+      }
     }
   },
   "6aed7e79": {
@@ -13226,15 +13891,15 @@
     "role": "Bowler",
     "power": {
       "batting": 0,
-      "bowling": 47.86
+      "bowling": 47.79
     },
     "power_details": {
       "batting": {},
       "bowling": {
-        "wicket_score": 26.32,
-        "economy_score": 69.74,
-        "dot_score": 11.84,
-        "confidence": 23.2
+        "wicket_score": 29.86,
+        "economy_score": 72.51,
+        "dot_score": 15.64,
+        "confidence": 42.31
       }
     }
   }
