@@ -1265,6 +1265,8 @@ function handleDrop(event, targetSlot) {
     onClick={() => {
       setIsLocked(false)
       setTeamResult(null)
+      setSelectedPlayers(Array(11).fill(null))
+      setTeamName("")
     }}
   >
     BUILD ANOTHER XI
