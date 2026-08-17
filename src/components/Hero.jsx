@@ -30,6 +30,9 @@ function Hero() {
     Start Building Your XI
     <span aria-hidden="true">&rarr;</span>
   </a>
+    <div className="ipl-availability">
+  currently only available in IPL mode
+</div>
 
   <a className="hero-how-link" href="#how-it-works">
     How It Works
