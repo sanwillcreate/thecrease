@@ -4,7 +4,7 @@ import HowItWorks from "./components/HowItWorks"
 import Build from "./pages/Build"
 import Leaderboard from "./pages/leaderboard"
 import About from "./pages/about"
-import Footer from "./components/Footer"
+import Footer from "./components/footer"
 import { Analytics } from "@vercel/analytics/react"
 
 function App() {
